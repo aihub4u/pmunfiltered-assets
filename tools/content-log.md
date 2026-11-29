@@ -17,3 +17,9 @@
 | 2026-12-02 | 15:30 | carousel | kickoff-agenda | 60-min kickoff meeting agenda (built, to schedule) |
 | 2026-12-02 | 17:00 | reel | scope-creep-vs-cr | Scope creep vs change request (built, to schedule) |
 | 2026-11-29 | 18:08 | stick-reel | stick-small-change | "Just a small change" stick-figure Reel, Shubh voice (posted on request). Note: overlaps 2 Dec scope-creep-vs-cr; when remaking 2 Dec Reels, pick a different topic for that slot |
+
+## Run notes
+- 2026-11-29 (daily run, target 2026-12-01): all 4 slots for 1 Dec already scheduled in Buffer (c3-moscow, r4-almost-done, c4-escalation-email, r5-ai-status-report); nothing new created. 8 posts queued (30 Nov + 1 Dec). Media URLs checked: 200. No errored posts. Private repo (Sarvam key) not reachable from this run, so no voiceover work was possible. 2 Dec still needs scheduling (day file exists; its 2 Reels are silent `reel` type, and 17:00 scope-creep-vs-cr overlaps stick-small-change).
+
+## Weekly review
+- Week ending 2026-11-29: 4 posts sent on 29 Nov (r1-chhota-sa-change x2 versions, status-report carousel, stick-small-change). Buffer has no metrics yet (aggregate shows 0, per-post metrics null; account connected 29 Nov). No top/bottom ranking possible this week; re-check next Sunday.
