@@ -1,0 +1,50 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 4.012,
+  "text": "Friday, six PM. Everyone is leaving. And the PM is still writing the weekly status report."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 4.52,
+  "text": "Forty-five minutes of copying notes from five different chats. Like planning a family trip from the cousins' WhatsApp group."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.213,
+  "text": "Here's the shortcut. Paste your meeting notes into AI with this prompt."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 6.56,
+  "text": "Act as a project manager. Turn these notes into a status report: RAG status, progress, next week, risks with owners, decisions needed."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 3.86,
+  "text": "Bonus line: flag anything that sounds like a risk, but wasn't called one."
+ },
+ {
+  "i": 5,
+  "file": "vo_05.wav",
+  "secs": 7.019,
+  "text": "Five minutes, done. But remember: AI drafts, the PM verifies. और confidential client data paste करने से पहले company policy check करो."
+ },
+ {
+  "i": 6,
+  "file": "vo_06.wav",
+  "secs": 2.342,
+  "text": "Now you can leave at six, like a normal human being."
+ },
+ {
+  "i": 7,
+  "file": "vo_07.wav",
+  "secs": 2.462,
+  "text": "Follow PM Unfiltered for more real PM situations."
+ }
+]
