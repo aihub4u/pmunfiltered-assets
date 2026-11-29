@@ -27,3 +27,6 @@
 | 2026-12-01 | 08:00 | stick-reel | almost-done-v2 | Remade (29 Nov): voiced illustrated "almost done" Reel: standup, "bas 5 minute", plumber "kal pakka", 90% bar, Definition of Done |
 | 2026-12-01 | 17:00 | stick-reel | ai-status-v2 | Remade (29 Nov): voiced illustrated AI status-report Reel: Friday 6 pm, cousins' WhatsApp chaos, prompt, hidden risk, leave at 6 |
 | 2026-12-01 | 07:00/15:30 | carousel | c3-moscow, c4-escalation-email | Captions rewritten (29 Nov): shaadi menu MoSCoW; pocket-money escalation email |
+| 2026-11-30 | 08:00 | stick-reel | watermelon-v3 | Remade (29 Nov): voiced illustrated watermelon status Reel: exam prep to mummy, captain at 50/5, weekly greens then red, early amber |
+| 2026-11-30 | 17:00 | stick-reel | interview-delay-v3 | Remade (29 Nov): voiced illustrated interview Reel: delayed project answered via a late wedding caterer (root cause, impact, options, communicate) |
+| 2026-11-30 | 07:00/15:30 | carousel | c1-raid-log, c2-raci | Captions rewritten (29 Nov): family trip RAID log; "doodh kaun laayega" RACI |
