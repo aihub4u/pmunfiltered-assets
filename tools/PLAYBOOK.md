@@ -60,3 +60,7 @@ Before scheduling, check each post: is there a laugh line? is there an everyday 
 
 ## Report back
 End with a short summary: posts created (slot, title), any failures fixed, and (Sundays) the week's numbers. Never claim a post was published unless Buffer shows `sent`.
+
+## Monetisation status (29 Nov)
+- Affiliate marketing is PARKED by Raj until the account grows. Do not add affiliate links, tool promotions or "comment TOOLS" prompts until he says otherwise.
+- Focus now: audience growth with daily posts (humour + real-life rule). Any product launch or pricing needs Raj's approval first.
