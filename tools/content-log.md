@@ -23,3 +23,4 @@
 
 ## Weekly review
 - Week ending 2026-11-29: 4 posts sent on 29 Nov (r1-chhota-sa-change x2 versions, status-report carousel, stick-small-change). Buffer has no metrics yet (aggregate shows 0, per-post metrics null; account connected 29 Nov). No top/bottom ranking possible this week; re-check next Sunday.
+| 2026-11-29 | 21:11 | stick-reel | real-life-pm | "You are already a PM": real-life PM collage Reel (wedding, relatives, home RACI, groceries, Goa, diet, interview), Shubh voice, posted on request |
