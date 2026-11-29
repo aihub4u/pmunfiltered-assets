@@ -58,3 +58,15 @@
 - How to run a 15-minute standup
 - 1:1 questions for underperforming team members
 - How to present bad news to leadership
+
+## Real-life x PM ideas (humour + everyday example)
+- Shaadi planning = scope creep, budget overrun, 300 stakeholders (done 29 Nov as the collage Reel)
+- Family road trip = critical path (one person's 40-minute "5 minute" bathroom break)
+- Diwali cleaning = sprint planning (Mom is the Product Owner, nobody can say no)
+- Cricket team selection on the colony ground = resource allocation and RACI
+- Cooking for guests = dependency management (the gas cylinder runs out at 8 pm)
+- Moving house = risk register (packers + "fragile" boxes)
+- School project made by parents the night before = deadline management and "almost done"
+- Kitty party / society WhatsApp group = stakeholder communication
+- Monthly budget at home = cost baseline vs actuals
+- Train ticket Tatkal booking at 10 am = go-live day with a hard cutover

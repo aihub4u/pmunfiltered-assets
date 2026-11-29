@@ -35,6 +35,16 @@ Brand: navy #0F1B2D, amber #FFB020, green #22C55E, coral #FF5A4E. "PM." wordmark
 6. Create the 4 Buffer posts from `manifest.json`. Then `list_posts` to confirm 4 new scheduled posts with `error: null`.
 7. Append the 4 posts (date, slot, type, id, topic) to `content-log.md`, commit, push.
 
+## Content rule: humour + a real-life example in EVERY post (from Raj, 29 Nov)
+Every carousel, Reel and caption must have both:
+1. **A funny hook or punchline**: relatable desi office/home humour (the "chhota sa change" client, the 58-minute "quick call", Sharma aunty knowing first, samosa as the diet blocker). Light and kind: laugh at situations, never at a group of people, and no real company or person names.
+2. **A real-life example**: tie the PM concept to everyday Indian life (weddings, family trips, groceries, festivals, cricket, cooking, moving house, school projects) or a concrete office scene. Name the concept, show the everyday version, then the work version.
+Pattern that works: everyday situation (funny) -> "that's literally <PM concept>" -> how to do it right at work (one practical takeaway).
+- Carousels: slide 1 = funny hook with the everyday example; middle slides = concept with one real-life analogy each; last slide = practical takeaway + follow.
+- Reels: hook line is the joke; one everyday scene per concept; punchline before the follow card. Prefer the illustrated collage scene pack (tools/stick/web/rl.js: stickers, polaroids, doodle draw-on) for real-life scenes.
+- Captions: open with the joke, list the real-life <-> PM comparisons, end with a "tag the person who..." prompt.
+Before scheduling, check each post: is there a laugh line? is there an everyday example? If either is missing, rewrite it.
+
 ## Voiceover and stick-figure Reels (Sarvam)
 - Voiced Reels use the stick-figure style: write a spec like `tools/stick/specs/sample_scope.py` and build it with `python3 tools/make_stick.py <spec> <out.mp4>` (run `npm install` in tools/stick first). Scene types: message, reply (verdict galat/sahi), list, team, idea, timer, explain, checklist, cta. Each scene is timed to its voice line.
 - **Script language: about 90% English, 10% Hindi** for flavour (e.g. "Weekend गया", "हो जाएगा ना?"). In `vo`, write Hindi words in Devanagari and English words in Latin script, since that is what Sarvam pronounces correctly. Write `cap` (the on-screen caption) fully in Roman script. One line per scene, 6 to 16 words, hook first. Speech-bubble and list text on screen should be mostly English too.
