@@ -24,8 +24,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 
 
 def cfg():
-    return {"engine": os.environ.get("VOICE_ENGINE", "clone"), "pace": float(os.environ.get("VOICE_PACE", "1.12")),
-            "speaker": os.environ.get("VOICE_SPEAKER", "shubh"), "temperature": float(os.environ.get("VOICE_TEMPERATURE", "0.8"))}
+    return {"engine": os.environ.get("VOICE_ENGINE", "stock"), "pace": float(os.environ.get("VOICE_PACE", "1.15")),
+            "speaker": os.environ.get("VOICE_SPEAKER", "shubh"), "temperature": float(os.environ.get("VOICE_TEMPERATURE", "0.9"))}
 
 
 def _key():

@@ -5,6 +5,7 @@ Usage (from tools/):  python3 make_day.py days/2026-12-02.py [--stills]
 A day file defines DATE = "YYYY-MM-DD" and POSTS, a list of 4 dicts in slot order:
   {"slot": "07:00", "type": "carousel", "id": "...", "theme": "light"|"dark", "slides": [...], "caption": "..."}
   {"slot": "08:00", "type": "reel", "id": "...", "build": fn, "caption": "..."}
+  {"slot": "17:00", "type": "stick-reel", "id": "...", "music": "far-behind", "scenes": [...], "caption": "..."}  (voiced, see make_stick.py)
        fn() -> (scenes, music_key)  ; music start offset comes from kit.TRACKS unless fn returns a 3rd value
 Outputs: ../assets/<DATE>/ files + manifest.json (dueAt, type, caption with music credit, public URLs).
 """
@@ -37,6 +38,20 @@ def main():
     manifest = []
     for p in day.POSTS:
         due = f"{day.DATE}T{p['slot']}:00+05:30"
+        if p["type"] == "stick-reel":
+            # voiced stick-figure Reel: p has "music", "scenes" (see make_stick.py), "caption"
+            import make_stick, subprocess as _sp
+            fn = f"{p['id']}.mp4"
+            total = make_stick.build({"id": p["id"], "music": p.get("music", "far-behind"), "scenes": p["scenes"]},
+                                     os.path.join(out, fn), os.path.join("/tmp", "stick_" + p["id"]))
+            sheet = os.path.join(review, f"{p['id']}.png")
+            _sp.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(out, fn), "-vf", "fps=1/2,scale=240:-1,tile=8x2", "-frames:v", "1", sheet])
+            mk = p.get("music", "far-behind")
+            cap = p["caption"].rstrip(); parts = cap.rsplit("\n\n", 1)
+            cap = parts[0] + "\n\n" + kit.credit(mk) + ("\n\n" + parts[1] if len(parts) > 1 else "")
+            manifest.append({"slot": p["slot"], "dueAt": due, "type": "reel", "id": p["id"], "caption": cap,
+                             "video": RAW + f"{day.DATE}/{fn}", "seconds": round(total, 1), "music": mk})
+            print("ok", p["slot"], p["type"], p["id"]); continue
         if p["type"] == "carousel":
             urls, thumbs = [], []
             n = len(p["slides"])
