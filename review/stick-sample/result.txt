@@ -1,0 +1,2 @@
+sample-clone.mp4 (VOICE_ENGINE=clone, pace 1.2): OK 28.7s
+sample-shubh.mp4 (VOICE_ENGINE=stock, speaker shubh, pace 1.15, temp 0.9): OK 23.7s
