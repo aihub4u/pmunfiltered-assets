@@ -88,7 +88,11 @@ def build(spec, out_mp4, workdir):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", os.path.join(workdir, "silent.mp4"), "-ss", str(st), "-i", MUSIC[key],
                     "-filter_complex", f"[1:a]atrim=0:{total + .6:.2f},afade=t=in:d=0.3,afade=t=out:st={max(0, total - 1):.2f}:d=1[a]",
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-shortest", with_music], check=True)
-    voice.mix_into(with_music, vo_wav, out_mp4)
+    big = os.path.join(workdir, "mixed.mp4")
+    voice.mix_into(with_music, vo_wav, big)
+    # keep files small (~6 MB for 30 s) for GitHub hosting and Instagram
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", big, "-c:v", "libx264", "-preset", "slow", "-crf", "23", "-maxrate", "6M",
+                    "-bufsize", "12M", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", out_mp4], check=True)
     return total
 
 
