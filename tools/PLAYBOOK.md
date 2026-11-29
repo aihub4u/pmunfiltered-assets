@@ -35,8 +35,10 @@ Brand: navy #0F1B2D, amber #FFB020, green #22C55E, coral #FF5A4E. "PM." wordmark
 6. Create the 4 Buffer posts from `manifest.json`. Then `list_posts` to confirm 4 new scheduled posts with `error: null`.
 7. Append the 4 posts (date, slot, type, id, topic) to `content-log.md`, commit, push.
 
-## Voiceover (Sarvam, cloned Hinglish voice)
-- Every Reel gets a voiceover when Sarvam is available: add `"vo": [...]` to the Reel's post dict, **one Hinglish line per scene** (Roman script, conversational, 6 to 14 words, the hook line first). `make_day.py` voices each line with `voice.py`, stretches a scene if its line is longer, and ducks the music under the voice.
+## Voiceover and stick-figure Reels (Sarvam)
+- Voiced Reels use the stick-figure style: write a spec like `tools/stick/specs/sample_scope.py` and build it with `python3 tools/make_stick.py <spec> <out.mp4>` (run `npm install` in tools/stick first). Scene types: message, reply (verdict galat/sahi), list, team, idea, timer, explain, checklist, cta. Each scene is timed to its voice line.
+- **Script language: about 90% English, 10% Hindi** for flavour (e.g. "Weekend गया", "हो जाएगा ना?"). In `vo`, write Hindi words in Devanagari and English words in Latin script, since that is what Sarvam pronounces correctly. Write `cap` (the on-screen caption) fully in Roman script. One line per scene, 6 to 16 words, hook first. Speech-bubble and list text on screen should be mostly English too.
+- Voice engine and settings: pending Raj's pick from review/voice-compare and review/stick-sample (set VOICE_ENGINE / VOICE_PACE / VOICE_SPEAKER / VOICE_TEMPERATURE).
 - The key lives in the private repo `aihub4u/pmunfiltered-private` (file `sarvam_key.txt`), cloned next to this repo at `/home/claude/pmunfiltered-private`. Never copy the key into this public repo, a commit, a caption or a report.
 - Check first: `curl -s -o /dev/null -w "%{http_code}" -X POST https://api.sarvam.ai/voices/clone`. If it returns 000 (network blocked) or the private repo/key is missing, render the Reels without `"vo"` and mention it in the report.
 - Write numbers as words in VO lines ("paanch minute"), keep English PM terms as they are (scope, sprint, UAT).
