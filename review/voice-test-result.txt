@@ -1,5 +1,4 @@
-Sarvam voice test — 2026-11-29 11:47:18 UTC
-Network check (POST https://api.sarvam.ai/voices/clone): 000 — blocked by the cloud agent proxy
-Result: FAILED
-Error: urllib.error.URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
-No HTTP request reached Sarvam, so there is no Sarvam status code or response body. api.sarvam.ai needs to be allowed in this environment's network settings.
+Sarvam voice test - 2026-11-29 11:49 UTC
+Network check (POST https://api.sarvam.ai/voices/clone): 000 - blocked by agent proxy
+Result: ERROR urllib.error.URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>
+No HTTP response from Sarvam (request never left the sandbox network).
