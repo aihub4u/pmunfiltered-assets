@@ -1,0 +1,17 @@
+# Content log
+
+| Date | Slot | Type | Id | Topic |
+|---|---|---|---|---|
+| 2026-11-29 | 16:06 | reel | r1-chhota-sa-change | Client "chhota sa change" (galat vs sahi jawab) |
+| 2026-11-30 | 07:00 | carousel | c1-raid-log | RAID log basics |
+| 2026-11-30 | 08:00 | reel | r2-watermelon-status | Watermelon status report |
+| 2026-11-30 | 15:30 | carousel | c2-raci | RACI with IT example |
+| 2026-11-30 | 17:00 | reel | r3-interview-delay | Interview: project delay question |
+| 2026-12-01 | 07:00 | carousel | c3-moscow | MoSCoW prioritisation |
+| 2026-12-01 | 08:00 | reel | r4-almost-done | "Almost done" + Definition of Done |
+| 2026-12-01 | 15:30 | carousel | c4-escalation-email | 5-line escalation email |
+| 2026-12-01 | 17:00 | reel | r5-ai-status-report | AI prompt: notes to status report |
+| 2026-12-02 | 07:00 | carousel | interview-scenarios | 5 PM interview scenario questions (built, to schedule) |
+| 2026-12-02 | 08:00 | reel | quick-call | "Quick 5 min call" (built, to schedule) |
+| 2026-12-02 | 15:30 | carousel | status-report | 6-section status report (built, to schedule) |
+| 2026-12-02 | 17:00 | reel | scope-creep-vs-cr | Scope creep vs change request (built, to schedule) |

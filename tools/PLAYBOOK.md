@@ -1,0 +1,43 @@
+# PM Unfiltered: daily content playbook
+
+Account: Instagram @pmunfiltered.in (faceless, Hinglish-heavy, Indian IT/GCC delivery audience).
+Brand: navy #0F1B2D, amber #FFB020, green #22C55E, coral #FF5A4E. "PM." wordmark with the amber dot.
+
+## Daily slots (IST), every day
+| Slot | Type |
+|---|---|
+| 07:00 | Image post (carousel, 6 to 8 slides) |
+| 08:00 | Reel |
+| 15:30 | Image post (carousel) |
+| 17:00 | Reel |
+
+## Buffer
+- Organization "My organization" id `6b0bef9d785fb922224f3274`; Instagram channel pmunfiltered.in id `6b0bf5848541f09ecbe22a69`.
+- Free plan: max 10 scheduled posts at a time. So the run builds the day **after tomorrow** (4 posts), which keeps 8 queued.
+- Create posts with `schedulingType: automatic`, `mode: customScheduled`, `dueAt` like `2026-12-02T07:00:00+05:30`.
+  Reels: `metadata.instagram = {type: "reel", shouldShareToFeed: true}`, video asset URL, thumbnailOffset ~2000.
+  Carousels: `metadata.instagram = {type: "post", shouldShareToFeed: true}`, image assets with altText.
+- The account owner chose auto-posting: schedule directly (no drafts). Never use shareNow unless asked.
+
+## How to make a day
+1. Read `content-log.md` (what has already been posted) and `topic-bank.md`. Pick 2 Reel topics + 2 carousel topics not yet used.
+   Mix pillars across the day: one scenario/relatable Reel, one career/AI/framework Reel; one framework/template carousel, one career/email-script carousel.
+2. Write `tools/days/YYYY-MM-DD.py` following `days/2026-12-02.py` (the worked example) and `kit.py` (r1..r5 are more examples).
+   - Reels: 15 to 20 s, the hook visible in frame 1, a scene change every 1.5 to 3 s, visuals (chat bubbles, cards, stamps,
+     checklists, timers, meters), amber highlight on the key words, CTA scene at the end. Build scene lengths in beats: `B = beat(track)`.
+   - Use the 6 tracks in rotation (`kit.TRACKS`), don't use the same track twice in one day. The music credit is added to the caption automatically.
+   - Carousels: cover slide = hook + sub line; one idea per slide; an example box on most slides; end slide = save/follow CTA.
+   - Captions: Hinglish, hook line first, the takeaway, one question to drive comments, then the hashtag line last.
+   - Never invent statistics. No real company or person names in examples. Keep it practical, no motivational filler.
+3. `cd tools && python3 make_day.py days/YYYY-MM-DD.py` → renders to `assets/YYYY-MM-DD/` with `manifest.json`, and review sheets to `review/YYYY-MM-DD/`.
+4. **Look at every review sheet** (Read the PNGs). Fix overflowing text, clipped words, empty frames, anything ugly; re-run.
+5. Commit and push (`git -c push.negotiate=true push origin HEAD`). Check one URL per post returns 200 with curl.
+6. Create the 4 Buffer posts from `manifest.json`. Then `list_posts` to confirm 4 new scheduled posts with `error: null`.
+7. Append the 4 posts (date, slot, type, id, topic) to `content-log.md`, commit, push.
+
+## Daily checks (same run)
+- `list_posts` for status `sent` / `error` over the last 24 h. If a post errored, fix the cause (usually the media URL or format) and reschedule it into the next free slot.
+- Sundays: `get_aggregated_post_metrics` for the last 7 days and per-post metrics; note the top 2 and bottom 2 posts in `content-log.md` under a "Weekly review" heading, and lean the next week's topics toward what worked.
+
+## Report back
+End with a short summary: posts created (slot, title), any failures fixed, and (Sundays) the week's numbers. Never claim a post was published unless Buffer shows `sent`.

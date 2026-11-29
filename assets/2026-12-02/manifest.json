@@ -1,0 +1,76 @@
+[
+ {
+  "slot": "07:00",
+  "dueAt": "2026-12-02T07:00:00+05:30",
+  "type": "carousel",
+  "id": "interview-scenarios",
+  "caption": "PM interview ke 5 scenario questions aur unke answer ka structure.\n\nYaad rakho: interviewer process aur real example sunna chahta hai, theory nahi.\n\nKaunsa question sabse tough laga? Comment karo.\n\n#projectmanagement #projectmanager #pmlife #corporatelife #itlife #scrummaster #teamlead #deliverymanager #agile #pminterview #interviewtips #careergrowth",
+  "images": [
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-02/interview-scenarios-01.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-02/interview-scenarios-02.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-02/interview-scenarios-03.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-02/interview-scenarios-04.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-02/interview-scenarios-05.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-02/interview-scenarios-06.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-02/interview-scenarios-07.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-02/interview-scenarios-08.jpg"
+  ],
+  "alts": [
+   "5 scenario questions jo har PM interview mein aate hain",
+   "\"Stakeholder aapse agree nahi kar raha. Kya karoge?\"",
+   "\"Team member baar baar deadline miss karta hai.\"",
+   "\"Client last minute scope add karna chahta hai.\"",
+   "\"Project budget overrun ho raha hai.\"",
+   "\"Aapka sabse failed project kaunsa tha?\"",
+   "Har answer mein ek real example do",
+   "Interview se pehle save kar lo."
+  ]
+ },
+ {
+  "slot": "08:00",
+  "dueAt": "2026-12-02T08:00:00+05:30",
+  "type": "reel",
+  "id": "quick-call",
+  "caption": "\"Bas 5 minute ka call\" kabhi 5 minute ka nahi hota.\n\nAgle baar: \"Sure! Agenda share kar dijiye, 15 min ka slot bhejta hoon.\"\nAgenda = purpose clear. Timebox = time bacha.\n\nAapka record kitne minute ka 'quick call' hai?\n\nMusic: Far Behind by Bluewave (freetouse.com)\n\n#projectmanagement #projectmanager #pmlife #corporatelife #itlife #scrummaster #teamlead #deliverymanager #agile #meetings #clientmanagement #worklife",
+  "video": "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-02/quick-call.mp4",
+  "seconds": 18.1,
+  "music": "far-behind"
+ },
+ {
+  "slot": "15:30",
+  "dueAt": "2026-12-02T15:30:00+05:30",
+  "type": "carousel",
+  "id": "status-report",
+  "caption": "Status report ka 6-section format:\n\n1. Overall status (G/A/R)\n2. Done this week\n3. Next week\n4. Risks + owner\n5. Decisions needed\n6. Key dates\n\nBoss 30 second mein padh le, bas itna chahiye.\n\nTemplate (Excel + Google Sheets) chahiye? Comment mein 'STATUS' likho.\n\n#projectmanagement #projectmanager #pmlife #corporatelife #itlife #scrummaster #teamlead #deliverymanager #agile #statusreport #pmtemplates",
+  "images": [
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-02/status-report-01.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-02/status-report-02.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-02/status-report-03.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-02/status-report-04.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-02/status-report-05.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-02/status-report-06.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-02/status-report-07.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-02/status-report-08.jpg"
+  ],
+  "alts": [
+   "Status report jo boss 30 second mein padh le.",
+   "Ek word: Green, Amber ya Red",
+   "Kya complete hua",
+   "Kya plan hai",
+   "Kya bigad sakta hai, aur owner kaun",
+   "Aapko kisse kya chahiye",
+   "Next 2 milestones",
+   "Save karo. Friday ka report 10 minute ka kaam."
+  ]
+ },
+ {
+  "slot": "17:00",
+  "dueAt": "2026-12-02T17:00:00+05:30",
+  "type": "reel",
+  "id": "scope-creep-vs-cr",
+  "caption": "Scope creep aur change request mein fark sirf process ka hai.\n\nHar naye request pe 3 sawaal: impact kya hai, effort kitna hai, approve kaun karega.\n\nHaan bolo, par change request ke saath.\n\nMusic: Long Journey Home by Johny Grimes (freetouse.com)\n\n#projectmanagement #projectmanager #pmlife #corporatelife #itlife #scrummaster #teamlead #deliverymanager #agile #scopecreep #changemanagement",
+  "video": "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-02/scope-creep-vs-cr.mp4",
+  "seconds": 14.9,
+  "music": "long-journey-home"
+ }
+]
