@@ -67,8 +67,23 @@ def main():
             sheet.save(os.path.join(review, f"{p['id']}.png"))
             fn = f"{p['id']}.mp4"
             total = acc
+            vo = p.get("vo")  # optional: one Hinglish line per scene, voiced with Sarvam
+            if vo and not stills_only:
+                import voice
+                assert len(vo) == len(scenes), f"{p['id']}: vo needs one line per scene ({len(scenes)})"
+                clips = voice.voice_lines(vo, os.path.join(review, p["id"] + "-vo"))
+                starts, t0 = [], 0.0
+                for sc, (_, secs) in zip(scenes, clips):
+                    sc.dur = max(sc.dur, secs + 0.35)  # stretch a scene so its line fits
+                    starts.append(t0 + 0.12); t0 += sc.dur
             if not stills_only:
                 total = render_reel(scenes, os.path.join(out, fn), kit.MUSIC[mk], start)
+                if vo:
+                    tmp_vo = os.path.join(review, p["id"] + "-vo", "track.wav")
+                    voice.build_vo_track(clips, starts, total, tmp_vo)
+                    music_only = os.path.join(review, p["id"] + "-music-only.mp4")
+                    os.replace(os.path.join(out, fn), music_only)
+                    voice.mix_into(music_only, tmp_vo, os.path.join(out, fn))
             cap = p["caption"].rstrip()
             # music credit goes just above the hashtag line
             parts = cap.rsplit("\n\n", 1)

@@ -35,6 +35,12 @@ Brand: navy #0F1B2D, amber #FFB020, green #22C55E, coral #FF5A4E. "PM." wordmark
 6. Create the 4 Buffer posts from `manifest.json`. Then `list_posts` to confirm 4 new scheduled posts with `error: null`.
 7. Append the 4 posts (date, slot, type, id, topic) to `content-log.md`, commit, push.
 
+## Voiceover (Sarvam, cloned Hinglish voice)
+- Every Reel gets a voiceover when Sarvam is available: add `"vo": [...]` to the Reel's post dict, **one Hinglish line per scene** (Roman script, conversational, 6 to 14 words, the hook line first). `make_day.py` voices each line with `voice.py`, stretches a scene if its line is longer, and ducks the music under the voice.
+- The key lives in the private repo `aihub4u/pmunfiltered-private` (file `sarvam_key.txt`), cloned next to this repo at `/home/claude/pmunfiltered-private`. Never copy the key into this public repo, a commit, a caption or a report.
+- Check first: `curl -s -o /dev/null -w "%{http_code}" -X POST https://api.sarvam.ai/voices/clone`. If it returns 000 (network blocked) or the private repo/key is missing, render the Reels without `"vo"` and mention it in the report.
+- Write numbers as words in VO lines ("paanch minute"), keep English PM terms as they are (scope, sprint, UAT).
+
 ## Daily checks (same run)
 - `list_posts` for status `sent` / `error` over the last 24 h. If a post errored, fix the cause (usually the media URL or format) and reschedule it into the next free slot.
 - Sundays: `get_aggregated_post_metrics` for the last 7 days and per-post metrics; note the top 2 and bottom 2 posts in `content-log.md` under a "Weekly review" heading, and lean the next week's topics toward what worked.
