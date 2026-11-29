@@ -1,0 +1,25 @@
+# Sample: "Just a small change" (scope creep). ~90% English, a little Hindi (Devanagari in vo, Roman in cap).
+SPEC = {
+    "id": "stick-small-change",
+    "music": "far-behind",
+    "scenes": [
+        {"type": "message", "who": "client", "text": "Just a small change. Friday tak ho jayega na?", "header": "CLIENT",
+         "vo": "Client says: just a small change. Friday तक हो जाएगा ना?",
+         "cap": "Client says: just a small change. Friday tak ho jayega na?"},
+        {"type": "reply", "verdict": "galat", "text": "Sure, no problem!",
+         "vo": "And the PM says: sure, no problem!", "cap": "And the PM says: sure, no problem!"},
+        {"type": "list", "calFrom": "MON", "cal": "FRI", "items": ["Small change", "+ new screen", "+ API update", "+ testing", "+ UAT again"],
+         "vo": "Then the small change brings a new screen, an API update, and one more round of UAT.",
+         "cap": "Then the small change brings a new screen, an API update, and one more round of UAT."},
+        {"type": "team", "sign": "WEEKEND",
+         "vo": "And your team? Weekend गया।", "cap": "And your team? Weekend gaya."},
+        {"type": "idea", "text": "Impact first",
+         "vo": "Here's what good PMs do instead.", "cap": "Here's what good PMs do instead."},
+        {"type": "reply", "verdict": "sahi", "text": "Sure! Let me check the impact on timeline and cost, and share by EOD.",
+         "vo": "Sure! Let me check the impact on timeline and cost, and I'll share it by EOD.",
+         "cap": "Sure! Let me check the impact on timeline and cost, and I'll share it by EOD."},
+        {"type": "checklist", "items": [["Yes without impact", False], ["Impact, then yes", True], ["CR signed", True]],
+         "vo": "Impact first, then commitment. Simple.", "cap": "Impact first, then commitment. Simple."},
+        {"type": "cta", "vo": "Follow PM Unfiltered for more real PM situations.", "cap": "Follow PM Unfiltered for more real PM situations."},
+    ],
+}
