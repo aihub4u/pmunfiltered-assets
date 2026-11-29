@@ -1,21 +1,31 @@
-"""Hinglish voiceover via Sarvam's cloned-voice endpoint, plus mixing it into a rendered Reel.
+"""Hinglish voiceover via Sarvam, plus mixing it into a rendered Reel.
 
-Key: env SARVAM_API_KEY, or the first line of a file named by SARVAM_KEY_FILE
-(default ../../pmunfiltered-private/sarvam_key.txt, i.e. the private repo cloned next to this one).
-Never commit the key to this public repo.
+Write VO lines the way Sarvam recommends for Hinglish: Hindi words in Devanagari, English words in English script,
+e.g. "Client का सबसे खतरनाक message आया है!" Use "!" and "..." for energy and pauses.
 
-Dry run without the API (for testing layout/timing): VOICE_DRY_RUN=1 makes a quiet tone per line.
+Engines (env VOICE_ENGINE):
+  clone  (default) - your cloned voice: POST /voices/clone with voice_id; supports pace only
+  stock            - Bulbul v3 stock voice: POST /text-to-speech with speaker, pace, temperature (expressiveness)
+Env: VOICE_PACE (default 1.12), VOICE_SPEAKER (stock, default "shubh"), VOICE_TEMPERATURE (stock, default 0.8).
+
+Key: env SARVAM_API_KEY, or the first line of SARVAM_KEY_FILE
+(default ../../pmunfiltered-private/sarvam_key.txt). Never commit the key to this public repo.
+Dry run without the API: VOICE_DRY_RUN=1 makes a quiet tone per line.
 """
-import base64, json, os, subprocess, tempfile, wave
+import base64, json, os, subprocess, tempfile, urllib.error, urllib.request, wave
 import numpy as np
-import urllib.request
 
-API = "https://api.sarvam.ai/voices/clone"
+CLONE_API = "https://api.sarvam.ai/voices/clone"
+TTS_API = "https://api.sarvam.ai/text-to-speech"
 VOICE_ID = "svc-535dfe7e-e5ff-4c78-a945-50ad7b6f9c4a"
 LANG = "hi-IN"
 SR = 44100
-TEMPO = float(os.environ.get("VOICE_TEMPO", "1.1"))  # >1 = livelier, pitch unchanged
 HERE = os.path.dirname(os.path.abspath(__file__))
+
+
+def cfg():
+    return {"engine": os.environ.get("VOICE_ENGINE", "clone"), "pace": float(os.environ.get("VOICE_PACE", "1.12")),
+            "speaker": os.environ.get("VOICE_SPEAKER", "shubh"), "temperature": float(os.environ.get("VOICE_TEMPERATURE", "0.8"))}
 
 
 def _key():
@@ -34,21 +44,30 @@ def _multipart(fields):
     return body + f"--{b}--\r\n".encode(), f"multipart/form-data; boundary={b}"
 
 
+def _post(url, body, ctype):
+    req = urllib.request.Request(url, data=body, method="POST", headers={"api-subscription-key": _key(), "Content-Type": ctype})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return json.load(r)
+    except urllib.error.HTTPError as e:
+        raise RuntimeError(f"Sarvam HTTP {e.code}: {e.read().decode(errors='replace')[:500]}")
+
+
 def _read_wav(path):
     with wave.open(path) as w:
-        a = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
-    return a
+        return np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
 
 
 def _to_std_wav(src, dst):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-ac", "1", "-ar", str(SR), "-sample_fmt", "s16",
-                    "-af", f"atempo={TEMPO},silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+                    "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
                            "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
                            "acompressor=threshold=-20dB:ratio=3:attack=5:release=80,treble=g=2", dst], check=True)
 
 
-def tts_line(text, out_wav):
+def tts_line(text, out_wav, **over):
     """Voice one line to out_wav (mono 44.1 kHz). Returns seconds."""
+    c = cfg(); c.update(over)
     if os.environ.get("VOICE_DRY_RUN"):
         dur = max(1.2, len(text.split()) * 0.32)
         t = np.arange(int(dur * SR)) / SR
@@ -56,18 +75,23 @@ def tts_line(text, out_wav):
         with wave.open(out_wav, "w") as w:
             w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((a * 32767).astype(np.int16).tobytes())
         return dur
-    body, ctype = _multipart({"text": text, "language_code": LANG, "voice_id": VOICE_ID})
-    req = urllib.request.Request(API, data=body, method="POST", headers={"api-subscription-key": _key(), "Content-Type": ctype})
-    with urllib.request.urlopen(req, timeout=120) as r:
-        data = json.load(r)
+    if c["engine"] == "stock":
+        body = json.dumps({"text": text, "target_language_code": LANG, "model": "bulbul:v3", "speaker": c["speaker"],
+                           "pace": c["pace"], "temperature": c["temperature"], "speech_sample_rate": 44100}).encode()
+        data = _post(TTS_API, body, "application/json")
+        b64 = data["audios"][0]
+    else:
+        body, ctype = _multipart({"text": text, "language_code": LANG, "voice_id": VOICE_ID, "pace": c["pace"],
+                                  "speech_sample_rate": 44100})
+        data = _post(CLONE_API, body, ctype)
+        b64 = data.get("audio_b64") or data["audio"]
     raw = tempfile.mktemp(suffix=".wav")
-    open(raw, "wb").write(base64.b64decode(data["audio"]))
+    open(raw, "wb").write(base64.b64decode(b64))
     _to_std_wav(raw, out_wav)
     return len(_read_wav(out_wav)) / SR
 
 
 def voice_lines(lines, workdir):
-    """Voice each line; returns list of (wav_path, seconds)."""
     os.makedirs(workdir, exist_ok=True)
     out = []
     for i, line in enumerate(lines):
@@ -77,7 +101,6 @@ def voice_lines(lines, workdir):
 
 
 def build_vo_track(clips, starts, total, out_wav):
-    """Place each clip at its start time (s) on a silent track of `total` seconds."""
     track = np.zeros(int(total * SR) + SR, dtype=np.float32)
     for (p, _), st in zip(clips, starts):
         a = _read_wav(p)
@@ -90,7 +113,6 @@ def build_vo_track(clips, starts, total, out_wav):
 
 
 def mix_into(video, vo_wav, out):
-    """Duck the Reel's music under the voice and mux."""
     fc = ("[0:a]volume=0.55[m];[1:a]asplit=2[v][sc];[m][sc]sidechaincompress=threshold=0.03:ratio=8:attack=20:release=300[md];"
           "[md][v]amix=inputs=2:duration=first:normalize=0,loudnorm=I=-14:TP=-1.5:LRA=9[a]")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", video, "-i", vo_wav, "-filter_complex", fc, "-map", "0:v",
