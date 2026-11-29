@@ -259,7 +259,7 @@ const RL = {
     ctx_ = ctx; ctx.setTransform(1, 0, 0, 1, 0, 0);
     const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#16243c'); g.addColorStop(1, NAVYC); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
     ['💍', '👑', '🛒', '🌴', '🥟', '📋', '🎶', '👀'].forEach((e, i) => { const a = i / 8 * TAU + t * .5, r = 330; sticker(ctx, e, 540 + Math.cos(a) * r, 560 + Math.sin(a) * r * .75, 86, Math.sin(t + i) * .2, popIn(lt, i * .06)); });
-    pmLogo(ctx, 470, 470, 1.1 * popIn(lt, .1, .35));
+    { const ls = 1.1 * popIn(lt, .1, .35); pmLogo(ctx, 540 + 15 * ls, 560 - 60 * ls, ls); } // logo's visual centre sits on the orbit centre
     if (lt > .5) text(ctx, 'Corporate PM,', 540, 1000, 66, '#fff', null, 0);
     if (lt > .8) text(ctx, 'but make it relatable', 540, 1085, 62, AMBER, null, 0);
     if (lt > 1.0) text(ctx, '@pmunfiltered.in', 540, 1180, 44, '#a0acbe', null, 0);
