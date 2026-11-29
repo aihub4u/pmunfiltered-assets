@@ -159,7 +159,7 @@ const RL = {
   // 3. 300 relatives = stakeholders
   relatives(ctx, lt, t, sc, d) {
     ctx_ = ctx; fieldBG(ctx, t, '#ffd6e7', '#ffb3c7', 12);
-    const t3 = beat(sc, 'three', .15), tb = beat(sc, 'beta', .55);
+    const t3 = beat(sc, '300', .15), tb = beat(sc, 'beta', .55);
     const n = Math.round(lerp(0, 98, easeOut(clamp((lt - t3) / 1.1))));
     crowdHeads(ctx, n, t, 820);
     const cnt = Math.round(lerp(0, 300, easeOut(clamp((lt - t3) / 1.1))));
