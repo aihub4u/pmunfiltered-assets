@@ -16,3 +16,4 @@
 | 2026-11-29 | 16:15 | carousel | status-report | 6-section status report (posted early, on request) |
 | 2026-12-02 | 15:30 | carousel | kickoff-agenda | 60-min kickoff meeting agenda (built, to schedule) |
 | 2026-12-02 | 17:00 | reel | scope-creep-vs-cr | Scope creep vs change request (built, to schedule) |
+| 2026-11-29 | 18:08 | stick-reel | stick-small-change | "Just a small change" stick-figure Reel, Shubh voice (posted on request). Note: overlaps 2 Dec scope-creep-vs-cr; when remaking 2 Dec Reels, pick a different topic for that slot |
