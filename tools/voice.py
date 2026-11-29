@@ -14,6 +14,7 @@ API = "https://api.sarvam.ai/voices/clone"
 VOICE_ID = "svc-535dfe7e-e5ff-4c78-a945-50ad7b6f9c4a"
 LANG = "hi-IN"
 SR = 44100
+TEMPO = float(os.environ.get("VOICE_TEMPO", "1.1"))  # >1 = livelier, pitch unchanged
 HERE = os.path.dirname(os.path.abspath(__file__))
 
 
@@ -41,8 +42,9 @@ def _read_wav(path):
 
 def _to_std_wav(src, dst):
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", src, "-ac", "1", "-ar", str(SR), "-sample_fmt", "s16",
-                    "-af", "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
-                           "silenceremove=start_periods=1:start_threshold=-45dB,areverse", dst], check=True)
+                    "-af", f"atempo={TEMPO},silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+                           "silenceremove=start_periods=1:start_threshold=-45dB,areverse,"
+                           "acompressor=threshold=-20dB:ratio=3:attack=5:release=80,treble=g=2", dst], check=True)
 
 
 def tts_line(text, out_wav):
