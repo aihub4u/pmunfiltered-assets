@@ -24,3 +24,6 @@
 ## Weekly review
 - Week ending 2026-11-29: 4 posts sent on 29 Nov (r1-chhota-sa-change x2 versions, status-report carousel, stick-small-change). Buffer has no metrics yet (aggregate shows 0, per-post metrics null; account connected 29 Nov). No top/bottom ranking possible this week; re-check next Sunday.
 | 2026-11-29 | 21:11 | stick-reel | real-life-pm | "You are already a PM": real-life PM collage Reel (wedding, relatives, home RACI, groceries, Goa, diet, interview), Shubh voice, posted on request |
+| 2026-12-01 | 08:00 | stick-reel | almost-done-v2 | Remade (29 Nov): voiced illustrated "almost done" Reel: standup, "bas 5 minute", plumber "kal pakka", 90% bar, Definition of Done |
+| 2026-12-01 | 17:00 | stick-reel | ai-status-v2 | Remade (29 Nov): voiced illustrated AI status-report Reel: Friday 6 pm, cousins' WhatsApp chaos, prompt, hidden risk, leave at 6 |
+| 2026-12-01 | 07:00/15:30 | carousel | c3-moscow, c4-escalation-email | Captions rewritten (29 Nov): shaadi menu MoSCoW; pocket-money escalation email |
