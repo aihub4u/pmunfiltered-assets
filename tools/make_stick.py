@@ -49,7 +49,11 @@ def build(spec, out_mp4, workdir):
         shutil.rmtree(workdir)
     shutil.copytree(os.path.join(STICK, "web"), os.path.join(workdir, "web"))
     scenes = spec["scenes"]
-    clips = voice.voice_lines([s.get("vo", "") or "." for s in scenes], os.path.join(workdir, "vo"))
+    if spec.get("vo_dir"):  # pre-recorded lines (e.g. voiced in the cloud): vo_dir/durations.json + vo_XX.wav
+        dj = json.load(open(os.path.join(spec["vo_dir"], "durations.json")))
+        clips = [(os.path.join(spec["vo_dir"], d["file"]), d["secs"]) for d in dj]
+    else:
+        clips = voice.voice_lines([s.get("vo", "") or "." for s in scenes], os.path.join(workdir, "vo"))
     t, starts, words = 0.25, [], []
     for i, (s, (_, secs)) in enumerate(zip(scenes, clips)):
         if not s.get("vo"):
@@ -67,6 +71,18 @@ def build(spec, out_mp4, workdir):
     env = dict(os.environ, NODE_PATH=os.path.join(STICK, "node_modules"))
     subprocess.run(["node", os.path.join(STICK, "render.js"), "video", "silent.mp4"], cwd=workdir, env=env, check=True)
 
+    intro = spec.get("intro"); ish = 0.0
+    if intro:  # prepend a pre-rendered intro clip (e.g. Manim); everything after it shifts
+        ish = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", intro], capture_output=True, text=True).stdout.strip())
+        main = os.path.join(workdir, "silent.mp4"); both = os.path.join(workdir, "silent_intro.mp4")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", intro, "-i", main, "-filter_complex",
+                        "[0:v]fps=30,scale=1080:1920,setsar=1,format=yuv420p[a];[1:v]fps=30,setsar=1,format=yuv420p[b];[a][b]concat=n=2:v=1[v]",
+                        "-map", "[v]", "-c:v", "libx264", "-crf", "17", "-preset", "medium", both], check=True)
+        os.replace(both, main)
+        starts = [x + ish for x in starts]
+        for s in scenes:
+            s["start"] += ish; s["end"] += ish
+        total += ish
     # voice track + light sfx (whoosh on each cut, pop on each scene)
     vo_wav = os.path.join(workdir, "vo.wav")
     voice.build_vo_track([c if scenes[i].get("vo") else (c[0], 0) for i, c in enumerate(clips)] if False else
@@ -79,6 +95,8 @@ def build(spec, out_mp4, workdir):
         k = int(max(0, s["end"] - .2) * SR); w_ = _whoosh(seed=i)
         if i < len(scenes) - 1 and k + len(w_) < len(vo):
             vo[k:k + len(w_)] += w_
+        if i == 0 and ish:
+            w0 = _whoosh(.35, seed=99); k0 = int(max(0, ish - .2) * SR); vo[k0:k0 + len(w0)] += w0
         k = int(starts[i] * SR); p = _pop()
         vo[k:k + len(p)] += p
     _write_wav(vo_wav, vo)

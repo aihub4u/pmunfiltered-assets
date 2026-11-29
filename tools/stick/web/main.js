@@ -61,6 +61,12 @@ function renderFrame(f) {
   if (prev && prev.tr === 'whip' && t < s.start + WT) { const p = 1 - easeOut((t - s.start) / WT); dx = p * 420; blur = p * 260; }
   renderShot(bctx, i, t);
   blit(buf, dx, blur);
+  // bloom: a brand-colour disc grows over the outgoing shot and shrinks off the next one (foreground-as-transition)
+  const BT = .28, maxR = 1150;
+  let br = 0, bcol = AMBER;
+  if (s.tr === 'bloom' && i < SHOTS.length - 1 && t > s.end - BT) { br = easeIn((t - (s.end - BT)) / BT) * maxR; bcol = s.bloomCol || AMBER; }
+  if (prev && prev.tr === 'bloom' && t < s.start + BT) { br = (1 - easeOut((t - s.start) / BT)) * maxR; bcol = prev.bloomCol || AMBER; }
+  if (br > 1) { out.save(); out.setTransform(1, 0, 0, 1, 0, 0); out.beginPath(); out.arc(540, 900, br, 0, Math.PI * 2); out.fillStyle = bcol; out.fill(); out.restore(); }
   // grade: vignette + grain
   out.save(); out.setTransform(1, 0, 0, 1, 0, 0);
   const g = out.createRadialGradient(540, 900, 500, 540, 960, 1250); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(10,5,20,.32)'); out.fillStyle = g; out.fillRect(0, 0, W, H);

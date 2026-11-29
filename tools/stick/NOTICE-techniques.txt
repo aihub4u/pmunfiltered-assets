@@ -1,0 +1,7 @@
+The "real life" scene pack (web/rl.js) borrows techniques and ideas, not code, from:
+- anidoodle (Apache-2.0, github.com/seigneurcui/anidoodle-draw-skill): draw-on doodle strokes, persistent actor, dealing cards, foreground-as-transition (bloom)
+- huashu-art-motion (MIT, github.com/alchaincyf/huashu-art-motion): storytime stick poses that snap and hold, kinetic keywords, collage
+- brag (MIT, github.com/latent-spaces/brag): hook in 2 s, readable holds, Reels safe zone
+- lemo-opuscar (github.com/lemomo-ai/lemo-opuscar): timeline-driven render(t) pipeline idea
+The intro (tools/manim/intro_reallife.py) is rendered with Manim Community (MIT).
+Emoji stickers use the system Noto Color Emoji font (OFL-1.1).

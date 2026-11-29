@@ -123,5 +123,5 @@ const SCENES = {
     drawStick(ctx, CH(PMC, { x: 540, y: 1190, s: 300, face: { eyes: 'happy', mouth: 'grin' }, arms: { L: [.3, -.1], R: [2.6 + Math.sin(t * 9) * .3, .3] } }));
   },
 };
-const SHOTS = SPEC.scenes.map((s, i) => ({ start: s.start, end: s.end, tr: i < SPEC.scenes.length - 1 ? 'whip' : 'cut',
-  draw(ctx, lt, t) { SCENES[s.type](ctx, lt, t, s, s.end - s.start); } }));
+const SHOTS = SPEC.scenes.map((s, i) => ({ start: s.start, end: s.end, tr: i < SPEC.scenes.length - 1 ? (s.tr || 'whip') : 'cut', bloomCol: s.bloomCol,
+  draw(ctx, lt, t) { s.idx = i; const R = (typeof RL !== 'undefined' && RL[s.type]) || SCENES[s.type]; R(ctx, lt, t, s, s.end - s.start); } }));
