@@ -13,5 +13,6 @@
 | 2026-12-01 | 17:00 | reel | r5-ai-status-report | AI prompt: notes to status report |
 | 2026-12-02 | 07:00 | carousel | interview-scenarios | 5 PM interview scenario questions (built, to schedule) |
 | 2026-12-02 | 08:00 | reel | quick-call | "Quick 5 min call" (built, to schedule) |
-| 2026-12-02 | 15:30 | carousel | status-report | 6-section status report (built, to schedule) |
+| 2026-11-29 | 16:15 | carousel | status-report | 6-section status report (posted early, on request) |
+| 2026-12-02 | 15:30 | carousel | kickoff-agenda | 60-min kickoff meeting agenda (built, to schedule) |
 | 2026-12-02 | 17:00 | reel | scope-creep-vs-cr | Scope creep vs change request (built, to schedule) |
