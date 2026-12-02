@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.681,
+  "text": "Manager texts at nine PM: just, hi. And then... typing stops."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.85,
+  "text": "Your brain: production तो नहीं तोड़ा? Am I fired? Appraisal गया?"
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.616,
+  "text": "You reply: yes sir? Forty minutes later... ok."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 4.161,
+  "text": "PM rule: never send just hi. Send the full message: what you need, and by when."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.097,
+  "text": "Send this to the manager who still texts just hi."
+ }
+]
