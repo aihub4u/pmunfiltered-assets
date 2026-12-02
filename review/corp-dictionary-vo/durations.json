@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.372,
+  "text": "Corporate dictionary. Let's take this offline means: मुझे नहीं पता."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 1.601,
+  "text": "Per my last email means: पढ़ा नहीं क्या?"
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 1.758,
+  "text": "Quick sync means: a one hour meeting."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 2.39,
+  "text": "Noted with thanks means: I will never read this again."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 3.68,
+  "text": "PM version: say what you mean. The ask, the owner, the date."
+ },
+ {
+  "i": 5,
+  "file": "vo_05.wav",
+  "secs": 2.698,
+  "text": "Send this to the colleague who still writes per my last email."
+ }
+]

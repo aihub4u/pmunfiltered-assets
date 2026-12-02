@@ -1,0 +1,29 @@
+[
+ {
+  "slot": "07:00",
+  "dueAt": "2026-12-03T07:00:00+05:30",
+  "type": "carousel",
+  "id": "stakeholder-map-shaadi",
+  "caption": "Every shaadi has a stakeholder map. Nobody draws it, and that's why Phupha ji is upset 😅\n\nProject manager tip: plot every stakeholder on power x interest.\n👑 Mummy-Papa = high power, high interest: manage closely (your sponsor)\n😤 Phupha ji = high power, low interest: keep satisfied (the senior leader)\n📱 Cousins' WhatsApp group = low power, high interest: keep informed (end users)\n🍛 Neighbour who comes for the food = low power, low interest: monitor (other teams)\n\nRedraw it every month. People change boxes the day the budget slips.\n\nSend this to the PM who forgot Phupha ji in the last steering committee 👇\n\n#projectmanagement #projectmanager #stakeholdermanagement #pmlife #corporatehumor",
+  "images": [
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-03/stakeholder-map-shaadi-01.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-03/stakeholder-map-shaadi-02.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-03/stakeholder-map-shaadi-03.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-03/stakeholder-map-shaadi-04.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-03/stakeholder-map-shaadi-05.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-03/stakeholder-map-shaadi-06.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-03/stakeholder-map-shaadi-07.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-03/stakeholder-map-shaadi-08.jpg"
+  ],
+  "alts": [
+   "Every shaadi has a stakeholder map. Nobody draws it.",
+   "2 questions for every stakeholder",
+   "Manage closely",
+   "Keep satisfied",
+   "Keep informed",
+   "Monitor",
+   "People change boxes",
+   "Draw your map before kickoff. Save this."
+  ]
+ }
+]

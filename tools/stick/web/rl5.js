@@ -65,3 +65,26 @@ RL5.overthink = function (ctx, lt, t, sc, d) {
   sweat(ctx, 360, 900, 36, clamp(lt - .3));
 };
 if (typeof RL !== 'undefined') Object.assign(RL, RL5);
+// ---------- corporate dictionary card: phrase on a dictionary page, "actually means" slams in on the key word ----------
+RL5.dictword = function (ctx, lt, t, sc, d) {
+  ctx_ = ctx; fieldBG(ctx, t, sc.c1 || '#fff4d6', sc.c2 || '#ffd98a', 140 + (sc.n || 0));
+  label(ctx, 'CORPORATE DICTIONARY 📖', 540, 200, 50, NAVYC, AMBER, 1, -.02);
+  if (sc.n) text(ctx, `${sc.n}/${sc.total || 4}`, 960, 330, 34, '#8e98b8', null, 0);
+  rrect(ctx, 80, 290, 920, 700, 36); fillStroke(ctx, '#fff', 8);
+  const ph = wrapText(ctx, '"' + (sc.word || '') + '"', 800, 70);
+  ph.forEach((l, i) => text(ctx, l, 540, 420 + i * 88, 70, NAVYC, null, 0));
+  const my = 420 + ph.length * 88;
+  text(ctx, 'phrase · corporate · used daily', 540, my, 32, '#8e98b8', null, 0);
+  line(ctx, 160, my + 50, 920, my + 50, 4, '#e3e7ef');
+  const tk = beat(sc, sc.mkey || 'means', .45) + .15;
+  text(ctx, 'ACTUALLY MEANS:', 540, my + 115, 40, CORL, null, 0);
+  if (lt <= tk) { rrect(ctx, 460, my + 170, 160, 80, 30); ctx.fillStyle = '#f1f3f7'; ctx.fill(); for (let j = 0; j < 3; j++) { circle(ctx, 505 + j * 35, my + 210 + Math.sin(t * 10 + j) * 6, 10); ctx.fillStyle = '#8e98b8'; ctx.fill(); } }
+  if (lt > tk) {
+    const ml = wrapText(ctx, sc.means || '', 760, 58);
+    ml.forEach((l, i) => label(ctx, l, 540, my + 215 + i * 105, 58, AMBER, NAVYC, popIn(lt, tk + .1 + i * .12), (i % 2 ? .015 : -.015)));
+    sticker(ctx, sc.emoji || '🫣', 800, 1150, 110, .15, popIn(lt, tk + .2));
+  }
+  const hit = lt > tk;
+  stick(PMC, { x: 540, y: 1260, s: 220, face: hit ? (sc.face || { eyes: 'smug', mouth: 'smirk' }) : { eyes: 'normal', mouth: 'flat' }, arms: hit ? { L: [.3, -.1], R: [2.6 + Math.sin(t * 9) * .3, .3] } : { L: [.3, -.1], R: [.3, -.1] }, shadow: false });
+};
+if (typeof RL !== 'undefined') Object.assign(RL, RL5);

@@ -1,0 +1,44 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 2.9,
+  "text": "PM interview question number two. Everything is urgent. Now what?"
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.877,
+  "text": "Five tasks, all urgent, one week. How will you prioritise?"
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.386,
+  "text": "Wrong answer: I will do everything. Weekend भी लगा दूँगा."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 4.077,
+  "text": "Right answer: list everything, then rank by business impact and deadline."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 3.283,
+  "text": "Agree the order with your stakeholder, and clearly tell them what moves."
+ },
+ {
+  "i": 5,
+  "file": "vo_05.wav",
+  "secs": 3.482,
+  "text": "Same as Mummy when guests arrive at seven: snacks first, curtains next week."
+ },
+ {
+  "i": 6,
+  "file": "vo_06.wav",
+  "secs": 1.69,
+  "text": "Question number three tomorrow. Follow."
+ }
+]
