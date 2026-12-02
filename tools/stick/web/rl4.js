@@ -41,7 +41,7 @@ const RL4 = {
   tagend(ctx, lt, t, sc, d) {
     ctx_ = ctx; ctx.setTransform(1, 0, 0, 1, 0, 0);
     const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#16243c'); g.addColorStop(1, NAVYC); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
-    slam(ctx, sc.big || 'TAG THAT COLLEAGUE 👇', 540, 380, 70, lt, .05, AMBER, NAVYC, -.03);
+    { const bt = sc.big || 'SEND THIS TO THAT COLLEAGUE 👇'; ctx.font = '700 70px Poppins'; const fs = Math.min(70, 70 * 940 / (ctx.measureText(bt).width * 1.1)); slam(ctx, bt, 540, 380, fs, lt, .05, AMBER, NAVYC, -.03); }
     clockFace(ctx, 540, 700, 170, 0, (sc.loopMin || 5) * clamp(lt / Math.max(.5, d)));
     text(ctx, '@pmunfiltered.in', 540, 990, 46, '#a0acbe', null, 0);
     stick(PMC, { x: 540, y: 1250, s: 220, face: { eyes: 'happy', mouth: 'grin' }, arms: { L: [.3, -.1], R: [2.6 + Math.sin(t * 9) * .3, .3] }, shadow: false });

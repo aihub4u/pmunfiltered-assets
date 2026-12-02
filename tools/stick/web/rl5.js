@@ -20,11 +20,12 @@ const RL5 = {
     // when does each message appear? keyed to a caption word, else evenly spread
     const times = msgs.map((m, i) => m.key ? beat(sc, m.key, (i + .5) / msgs.length) : .25 + i * Math.max(.6, (d - .6) / Math.max(1, msgs.length)));
     chatPhoneFrame(ctx, sc.title || 'Client', (msgs.some((m, i) => m.from === 'them' && lt > times[i] - .7 && lt < times[i]) ? 'typing…' : 'online'));
-    const maxW = 860; let y = 300; const laid = [];
+    const maxW = 860; let y = sc.headline ? 430 : 300; const laid = [];
     msgs.forEach((m, i) => { if (lt < times[i]) return; const b = bubbleH(ctx, m.text, maxW); laid.push({ m, b, i, y }); y += b.h + 26; });
     // typing indicator for the next received message
     const nxt = msgs.findIndex((m, i) => lt < times[i]);
-    const typing = nxt >= 0 && msgs[nxt].from === 'them' && lt > times[nxt] - .7;
+    let typing = nxt >= 0 && msgs[nxt].from === 'them' && lt > times[nxt] - .7;
+    if (sc.typingStops) { const a = beat(sc, sc.typingStops[0], .4), b = beat(sc, sc.typingStops[1], .8); if (lt > a && lt < b) typing = true; }
     const bottom = y + (typing ? 110 : 0); const scroll = Math.max(0, bottom - 1180);
     ctx.save(); ctx.translate(0, -scroll);
     laid.forEach(({ m, b, i, y }) => {
@@ -40,7 +41,27 @@ const RL5 = {
     });
     if (typing) { const yy = y; rrect(ctx, 50, yy, 150, 80, 22); ctx.fillStyle = '#202c33'; ctx.fill(); for (let j = 0; j < 3; j++) { circle(ctx, 95 + j * 30, yy + 40 + Math.sin(t * 10 + j) * 6, 9); ctx.fillStyle = '#8696a0'; ctx.fill(); } }
     ctx.restore();
-    if (sc.stamp && lt > d * .7) stamp(ctx, 540, 1060, .65 * popIn(lt, d * .7), sc.stamp, sc.stampCol || CORL);
+    if (sc.reactor) { const rx = sc.reactor; const ph = (rx.keys || []).filter(k => lt > beat(sc, k, .5)).length; const f = (rx.faces || [])[Math.min(ph, (rx.faces || []).length - 1)] || { eyes: 'normal', mouth: 'flat' };
+      stick(PMC, { x: 540, y: 1700, s: 900, face: f, arms: { L: [.3, -.1], R: { ik: [.13, -.83], bend: -1 } }, shadow: false, prop: (c, k, p) => { if (k === 'R') { c.save(); c.translate(p[0], p[1]); c.scale(1 / 900, 1 / 900); drawPhone(c, 14, -40, .8, .2); c.restore(); } } }); }
+    if (sc.headline) { ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); label(ctx, sc.headline, 540, 300, 64, AMBER, NAVYC, 1, -.03); ctx.restore(); }
+    if (sc.timeTag && lt > beat(sc, sc.timeTag[1], .5)) label(ctx, sc.timeTag[0], 540, 980, 50, '#fff', NAVYC, popIn(lt, beat(sc, sc.timeTag[1], .5)), .03);
+    if (sc.stamp && lt > (sc.stampKey ? beat(sc, sc.stampKey, .7) : d * .7)) stamp(ctx, 540, 1060, .65 * popIn(lt, sc.stampKey ? beat(sc, sc.stampKey, .7) : d * .7), sc.stamp, sc.stampCol || CORL);
   },
+};
+RL5.overthink = function (ctx, lt, t, sc, d) {
+  ctx_ = ctx; ctx.setTransform(1, 0, 0, 1, 0, 0);
+  const g = ctx.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#1b1f3b'); g.addColorStop(1, '#2d1b3b'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+  for (let i = 0; i < 30; i++) { const R = rng(i + 3); circle(ctx, R() * W, R() * 700, 2 + R() * 3); ctx.fillStyle = 'rgba(255,255,255,.6)'; ctx.fill(); }
+  circle(ctx, 880, 200, 70); ctx.fillStyle = '#ffe9a8'; ctx.fill();
+  // bed + PM under blanket holding phone
+  rrect(ctx, 120, 1000, 840, 180, 30); fillStroke(ctx, '#6c5ce7', 8); rrect(ctx, 150, 940, 220, 90, 40); fillStroke(ctx, '#f1f0ff', 7);
+  stick(PMC, { x: 300, y: 1180, s: 300, face: { eyes: lt > d * .3 ? 'spiral' : 'wide', mouth: 'o' }, arms: { L: [.3, -.1], R: { ik: [.16, -.66] } }, shadow: false });
+  drawPhone(ctx, 380, 900, .9, .1);
+  (sc.thoughts || []).forEach(([str, e, key], i) => { const at = beat(sc, key, .15 + i * .25), k = popIn(lt, at); if (k <= 0) return;
+    const x = [600, 330, 700][i % 3], y = [380, 560, 740][i % 3];
+    ctx.save(); ctx.translate(x, y); ctx.scale(k, k); ctx.rotate((i - 1) * .05);
+    ctx.font = '700 48px Poppins'; const w = ctx.measureText(str).width + 150; rrect(ctx, -w / 2, -60, w, 120, 60); fillStroke(ctx, '#fff', 7);
+    text(ctx, str, 30, 4, 48, NAVYC, null, 0); sticker(ctx, e, -w / 2 + 60, 0, 64, 0, 1); ctx.restore(); });
+  sweat(ctx, 360, 900, 36, clamp(lt - .3));
 };
 if (typeof RL !== 'undefined') Object.assign(RL, RL5);
