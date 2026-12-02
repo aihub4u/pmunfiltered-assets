@@ -18,8 +18,14 @@
 | 2026-12-02 | 17:00 | reel | scope-creep-vs-cr | Scope creep vs change request (built, to schedule) |
 | 2026-11-29 | 18:08 | stick-reel | stick-small-change | "Just a small change" stick-figure Reel, Shubh voice (posted on request). Note: overlaps 2 Dec scope-creep-vs-cr; when remaking 2 Dec Reels, pick a different topic for that slot |
 
+| 2026-12-03 | 07:00 | carousel | stakeholder-map-shaadi | Stakeholder map (power x interest) via shaadi relatives: Mummy-Papa, Phupha ji, cousins' group, neighbour for food. Buffer 6b1037bdff593e8eb8a9b3b4 |
+| 2026-12-03 | 08:00 | short-reel | interview-2 | PM Interview Question No. 2: everything is urgent, how do you prioritise (Mummy + guests at 7), 24.5 s, Shubh voice, Pinnacle. Buffer 6b1037be4162fbf51d0a8331. NEXT in series: No. 3 on 4 Dec 08:00 |
+| 2026-12-03 | 15:30 | short-reel | manager-hi | POV chat story: manager texts just "Hi" at 9 PM, 18 s, Shubh voice, Unstoppable. schedulingType notification (Raj adds a trending sound). Buffer 6b1037c957338ac70ade39f6 |
+| 2026-12-03 | 17:00 | short-reel | corp-dictionary | Corporate dictionary: take this offline / per my last email / quick sync / noted with thanks, 18 s, Shubh voice, The Choice. New `dictword` scene (rl5.js). Buffer 6b1037ca57338ac70ade3a3d |
 ## Run notes
 - 2026-11-29 (daily run, target 2026-12-01): all 4 slots for 1 Dec already scheduled in Buffer (c3-moscow, r4-almost-done, c4-escalation-email, r5-ai-status-report); nothing new created. 8 posts queued (30 Nov + 1 Dec). Media URLs checked: 200. No errored posts. Private repo (Sarvam key) not reachable from this run, so no voiceover work was possible. 2 Dec still needs scheduling (day file exists; its 2 Reels are silent `reel` type, and 17:00 scope-creep-vs-cr overlaps stick-small-change).
+
+- 2026-12-02 (daily run, target 2026-12-03): all 4 slots were empty; built and scheduled 4 posts (above). Sent in last 24 h: pov-quick-call (2 Dec 14:02 IST), interview-1 (2 Dec 20:34 IST); no errors. Sarvam voice worked (private repo was already cloned). Fixed `ivanswer` item labels overlapping the interviewer's head (stamp moves right, labels in the band above heads). Carousel font has no emoji glyphs: keep emoji out of slide text. Queue after run: 4/10.
 
 ## Weekly review
 - Week ending 2026-11-29: 4 posts sent on 29 Nov (r1-chhota-sa-change x2 versions, status-report carousel, stick-small-change). Buffer has no metrics yet (aggregate shows 0, per-post metrics null; account connected 29 Nov). No top/bottom ranking possible this week; re-check next Sunday.
