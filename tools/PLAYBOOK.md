@@ -90,3 +90,16 @@ Data from the first 13 posts: Reels reached 110-645 people each, image posts onl
 4. Render: `cd tools && python3 make_stick.py stick/specs/<id>.py /tmp/<id>.mp4`, check 8 frames, fix overlaps.
 5. Copy to `assets/<date>/<id>.mp4`, commit, push, check the raw URL returns 200, then create the Buffer post (customScheduled, IST offset, music credit in caption).
 Scene types for short Reels (tools/stick/web/rl4.js): `pov` (lines, who, e1, e2), `callmin` (m0, m, tiles, muted, bubbles, keys, emojis), `tagend` (big, loopMin), `ivnum` (n, sub), `ivask` (q), `ivanswer` (ok, a, key, items[[emoji,label,word]]), `acfight`; plus everything in rl.js/rl2.js/rl3.js and the generic `cta` (emojis, l1, l2).
+
+## Growth rules from the reference skills (2 Dec) - see tools/skills/README.md
+These refine the VIRAL FORMAT section; where they conflict with older lines, these win.
+1. **Design for SENDS, not likes.** A DM share counts several times more than a like for reaching non-followers. Every Reel's payoff should make the viewer think of one specific person. Use the send-prompt structures: named-persona favour ("send this to the colleague who..."), receipt for a running argument, tagged callout (POV), useful list with a memorable name, validation send.
+2. **CTA: one ask, phrased as a send.** Use "Send this to the colleague who still believes in quick calls", not "Tag a friend / follow for more / comment YES" (those read as engagement bait and lose reach). Interview series may use "Question No. N+1 tomorrow" as the one ask.
+3. **3-second cliff.** First frame shows a 3-5 word bold headline (sound-off viewers), the first spoken word is the most interesting word, no intro. Keep on-screen text out of the bottom fifth except our burned-in captions (y about 1345).
+4. **One idea per Reel; open a loop in the hook, close it at the end; loop back to frame 0.** No dead air.
+5. **Captions are the search surface.** First line = hook + keyword phrase people search ("PM interview question", "project manager", "client meeting"). Hashtags: 3-5 relevant ones only (not 10).
+6. **Captions on screen are karaoke style** (spoken word pops in amber), already built into main.js.
+7. **New format available: chat story** (`chat` scene, rl5.js): WhatsApp-style thread that drips in with typing dots. Params: title, msgs [{from: "them"|"me", text, key (caption word that triggers it), react}], stamp, stampCol. Great for client/manager/family messages; use it at least 2-3 times a week.
+8. **Cuts snap to the music beat** automatically (make_stick.py, `beat_snap`, default on).
+9. **Read Insights honestly on Sundays:** shares per reach, average watch time vs length, follows per Reel. High views with no follows means the topic was not clear.
+10. **Trial Reels:** once the account passes 1,000 followers, test risky Reels as Trial Reels first (Raj does this in the app).

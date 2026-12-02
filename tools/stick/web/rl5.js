@@ -1,0 +1,46 @@
+// ---------- scene pack 5: text-message story (WhatsApp-style chat that drips in) ----------
+// From the text-message-animation skill (iart-ai, MIT): one message at a time on a rhythm, typing dots before
+// each received message, sent = right/green, received = left/white, ticks on sent, reactions land ~0.4 s later,
+// thread scrolls up to keep the newest bubble in view. Messages are timed to caption words when `key` is given.
+function chatPhoneFrame(ctx, title, sub) {
+  ctx.setTransform(1, 0, 0, 1, 0, 0);
+  ctx.fillStyle = '#0b141a'; ctx.fillRect(0, 0, W, H);
+  // wallpaper doodles
+  ctx.save(); ctx.globalAlpha = .06; const R = rng(5); for (let i = 0; i < 40; i++) { circle(ctx, R() * W, 200 + R() * 1500, 10 + R() * 30); ctx.strokeStyle = '#fff'; ctx.lineWidth = 3; ctx.stroke(); } ctx.restore();
+  ctx.fillStyle = '#1f2c34'; ctx.fillRect(0, 0, W, 190);
+  circle(ctx, 110, 120, 46); ctx.fillStyle = '#6b7c85'; ctx.fill(); text(ctx, (title || '?')[0], 110, 124, 44, '#fff', null, 0);
+  text(ctx, title || '', 180, 105, 44, '#e9edef', null, 0, 'Poppins', 700, 'left');
+  text(ctx, sub || 'online', 180, 152, 30, '#8696a0', null, 0, 'Poppins', 700, 'left');
+}
+function bubbleH(ctx, str, maxW) { const lines = wrapText(ctx, str, maxW - 70, 52); return { lines, h: 44 + lines.length * 66 }; }
+const RL5 = {
+  chat(ctx, lt, t, sc, d) {
+    ctx_ = ctx;
+    const msgs = sc.msgs || [];
+    // when does each message appear? keyed to a caption word, else evenly spread
+    const times = msgs.map((m, i) => m.key ? beat(sc, m.key, (i + .5) / msgs.length) : .25 + i * Math.max(.6, (d - .6) / Math.max(1, msgs.length)));
+    chatPhoneFrame(ctx, sc.title || 'Client', (msgs.some((m, i) => m.from === 'them' && lt > times[i] - .7 && lt < times[i]) ? 'typing…' : 'online'));
+    const maxW = 860; let y = 300; const laid = [];
+    msgs.forEach((m, i) => { if (lt < times[i]) return; const b = bubbleH(ctx, m.text, maxW); laid.push({ m, b, i, y }); y += b.h + 26; });
+    // typing indicator for the next received message
+    const nxt = msgs.findIndex((m, i) => lt < times[i]);
+    const typing = nxt >= 0 && msgs[nxt].from === 'them' && lt > times[nxt] - .7;
+    const bottom = y + (typing ? 110 : 0); const scroll = Math.max(0, bottom - 1180);
+    ctx.save(); ctx.translate(0, -scroll);
+    laid.forEach(({ m, b, i, y }) => {
+      const k = backOut(clamp((lt - times[i]) / .22)); const me = m.from === 'me';
+      ctx.font = '700 52px Poppins'; const w = Math.min(maxW, Math.max(...b.lines.map(l => ctx.measureText(l).width)) + 80);
+      const x = me ? W - 50 - w : 50;
+      ctx.save(); ctx.translate(me ? x + w : x, y); ctx.scale(k, k); ctx.translate(me ? -w : 0, 0);
+      rrect(ctx, 0, 0, w, b.h, 22); ctx.fillStyle = me ? '#005c4b' : '#202c33'; ctx.fill();
+      b.lines.forEach((l, j) => text(ctx, l, 36, 52 + j * 66, 52, '#e9edef', null, 0, 'Poppins', 700, 'left'));
+      if (me) text(ctx, '✓✓', w - 46, b.h - 18, 24, '#53bdeb', null, 0, 'Poppins', 700, 'left');
+      ctx.restore();
+      if (m.react && lt > times[i] + .4) sticker(ctx, m.react, me ? x + 30 : x + w - 30, y + b.h + 4, 56, 0, popIn(lt, times[i] + .4));
+    });
+    if (typing) { const yy = y; rrect(ctx, 50, yy, 150, 80, 22); ctx.fillStyle = '#202c33'; ctx.fill(); for (let j = 0; j < 3; j++) { circle(ctx, 95 + j * 30, yy + 40 + Math.sin(t * 10 + j) * 6, 9); ctx.fillStyle = '#8696a0'; ctx.fill(); } }
+    ctx.restore();
+    if (sc.stamp && lt > d * .7) stamp(ctx, 540, 1060, .65 * popIn(lt, d * .7), sc.stamp, sc.stampCol || CORL);
+  },
+};
+if (typeof RL !== 'undefined') Object.assign(RL, RL5);

@@ -7,7 +7,7 @@ Script rule: ~90% English, a little Hindi for flavour. In `vo`, write Hindi word
 Latin script (that's what Sarvam pronounces correctly). `cap` is the on-screen caption in Roman script (defaults to vo).
 Scene types: message, reply(verdict galat|sahi), list, team, idea, timer, explain, checklist, cta (see stick/web/scenes.js).
 """
-import json, os, shutil, subprocess, sys, wave
+import json, math, os, shutil, subprocess, sys, wave
 import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -59,6 +59,12 @@ def build(spec, out_mp4, workdir):
         if not s.get("vo"):
             secs = 0
         d = max(s.get("min", 1.6), secs + 0.35)
+        # snap the cut to the next music beat if it is within 0.3 s (cuts on the beat feel tighter)
+        bpm = TRACKS.get(spec.get("music", "far-behind"), (0, 0, 0, 0))[3] or 0
+        if bpm and spec.get("beat_snap", True):
+            bt = 60.0 / bpm; end = t + d; nxt = math.ceil(end / bt) * bt
+            if nxt - end < 0.3:
+                d = nxt - t
         starts.append(t)
         s["start"], s["end"] = round(t - (0.25 if i == 0 else 0), 3), round(t + d, 3)
         words += _words(s.get("cap") or s.get("vo", ""), t, t + max(secs, .5), i)

@@ -27,12 +27,25 @@ const CHUNKS = (() => {
 // caption style: all lowercase, no punctuation (hyphens become spaces; letters, digits and % stay)
 const capText = s => s.toLowerCase().replace(/[-\u2013\u2014]/g, ' ').replace(/[^\p{L}\p{N}% ]/gu, '').replace(/\s+/g, ' ').trim();
 function drawCaption(ctx, t) {
+  // karaoke style: words of the chunk in white, the word being spoken pops in amber
   const c = CHUNKS.find(c => t >= c.s && t < c.e); if (!c) return;
   const k = clamp((t - c.s) / .1); const sc = .82 + .18 * backOut(k);
+  const words = c.words.map(w => ({ w, s: capText(w.w) })).filter(o => o.s);
+  if (!words.length) return;
   ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.translate(540, 1345); ctx.scale(sc, sc);
-  ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = 18; ctx.shadowOffsetY = 5;
-  text(ctx, capText(c.text), 0, 0, 70, '#fff', '#111', 13, 'Poppins', 700);
-  ctx.shadowColor = 'transparent'; text(ctx, capText(c.text), 0, 0, 70, '#fff', '#111', 0, 'Poppins', 700);
+  ctx.font = '700 70px Poppins'; const gap = 22;
+  const ws = words.map(o => ctx.measureText(o.s).width); const total = ws.reduce((a, b) => a + b, 0) + gap * (ws.length - 1);
+  let x = -total / 2;
+  words.forEach((o, i) => {
+    const act = t >= o.w.s && t < (words[i + 1] ? words[i + 1].w.s : c.e);
+    const pop = act ? 1 + .12 * backOut(clamp((t - o.w.s) / .12)) : 1;
+    const cx = x + ws[i] / 2;
+    ctx.save(); ctx.translate(cx, 0); ctx.scale(pop, pop);
+    ctx.shadowColor = 'rgba(0,0,0,.55)'; ctx.shadowBlur = 18; ctx.shadowOffsetY = 5;
+    text(ctx, o.s, 0, 0, 70, act ? AMBER : '#fff', '#111', 13, 'Poppins', 700);
+    ctx.shadowColor = 'transparent'; text(ctx, o.s, 0, 0, 70, act ? AMBER : '#fff', '#111', 0, 'Poppins', 700);
+    ctx.restore(); x += ws[i] + gap;
+  });
   ctx.restore();
 }
 function renderShot(ctx, i, t) {
