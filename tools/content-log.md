@@ -31,4 +31,4 @@
 | 2026-11-30 | 17:00 | stick-reel | interview-delay-v3 | Remade (29 Nov): voiced illustrated interview Reel: delayed project answered via a late wedding caterer (root cause, impact, options, communicate) |
 | 2026-11-30 | 07:00/15:30 | carousel | c1-raid-log, c2-raci | Captions rewritten (29 Nov): family trip RAID log; "doodh kaun laayega" RACI |
 | 2026-12-02 | 14:02 | short-reel | pov-quick-call | POV "bas 5 minute ka quick call", 15 s, viral format (posted early on request; 17:00 slot left empty) |
-| 2026-12-03 | 08:00 | short-reel | interview-1 | PM Interview Question No. 1: stakeholder disagrees (AC fight with Papa), 21 s. Next in series: No. 2 on 4 Dec |
+| 2026-12-02 | 20:30 | short-reel | interview-1 | PM Interview Question No. 1: stakeholder disagrees (AC fight with Papa), 21 s. Moved to 2 Dec 20:30 on request. NEXT in series: No. 2 on 3 Dec 08:00 (slot is empty, the nightly job must fill it) |
