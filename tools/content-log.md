@@ -30,3 +30,5 @@
 | 2026-11-30 | 08:00 | stick-reel | watermelon-v3 | Remade (29 Nov): voiced illustrated watermelon status Reel: exam prep to mummy, captain at 50/5, weekly greens then red, early amber |
 | 2026-11-30 | 17:00 | stick-reel | interview-delay-v3 | Remade (29 Nov): voiced illustrated interview Reel: delayed project answered via a late wedding caterer (root cause, impact, options, communicate) |
 | 2026-11-30 | 07:00/15:30 | carousel | c1-raid-log, c2-raci | Captions rewritten (29 Nov): family trip RAID log; "doodh kaun laayega" RACI |
+| 2026-12-02 | 17:00 | short-reel | pov-quick-call | POV "bas 5 minute ka quick call", 15 s, viral format |
+| 2026-12-03 | 08:00 | short-reel | interview-1 | PM Interview Question No. 1: stakeholder disagrees (AC fight with Papa), 21 s. Next in series: No. 2 on 4 Dec |
