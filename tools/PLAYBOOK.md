@@ -64,3 +64,29 @@ End with a short summary: posts created (slot, title), any failures fixed, and (
 ## Monetisation status (29 Nov)
 - Affiliate marketing is PARKED by Raj until the account grows. Do not add affiliate links, tool promotions or "comment TOOLS" prompts until he says otherwise.
 - Focus now: audience growth with daily posts (humour + real-life rule). Any product launch or pricing needs Raj's approval first.
+
+## VIRAL FORMAT (from 2 Dec, approved by Raj) - this overrides the older slot rules above
+Data from the first 13 posts: Reels reached 110-645 people each, image posts only 3-4. Best post: the interview Reel (645 views, 13.5 s avg watch). Most Reels lost viewers after 6-10 s. Shares were 0-1.
+
+**Daily mix (IST): 3 Reels + 1 image post**
+| Slot | What | How it posts |
+|---|---|---|
+| 07:00 | Image post (carousel) with joke + real-life caption | automatic |
+| 08:00 | Reel: **PM Interview Question No. N** series (numbered, daily, ends "Question No. N+1 tomorrow, follow") | automatic |
+| 15:30 | Reel: **trending-sound Reel** (POV / corporate dictionary / desi family). Schedule it with `schedulingType: "notification"` so Raj gets a Buffer reminder, adds a trending sound in the Instagram app and publishes. Mix our music in anyway (he can swap it). | notification |
+| 17:00 | Reel: POV / corporate dictionary / desi family (whichever was not used at 15:30) | automatic |
+
+**Reel rules**
+- 12-20 s for POV / dictionary / family Reels (4-6 voice lines); 20-25 s for interview Reels (6-7 lines). Never over 30 s.
+- Hook text on screen from frame 0 (no slow intro). One joke per scene. Last scene loops back to the opening (e.g. clock back to "5 minute").
+- End with a share trigger: "Tag the colleague who...", "Send this to your team group".
+- Formats: (1) PM Interview Question No. N (track N in tools/content-log.md; next is No. 2 on 4 Dec), (2) POV: <situation>, (3) Corporate dictionary: "<phrase>" actually means..., (4) Desi family as PMs.
+- Captions: hook line first, 3-5 short lines, PM tip in one line, share trigger, music credit, 8-10 hashtags. Do not write "#1"/"#2" (Instagram reads them as hashtags): write "No. 1".
+
+**How to build a short Reel (the path used on 2 Dec)**
+1. Write `tools/scripts/<id>.json`: a list of voice lines (Hindi words in Devanagari, English in Latin, ~90% English).
+2. Write `tools/stick/specs/<id>.py` like `pov_quick_call.py` or `interview_1.py` (one scene per line, `cap` in Roman script, `vo_dir` = `review/<id>-vo`).
+3. Voice: `python3 tools/voice_only.py tools/scripts/<id>.json review/<id>-vo` (needs the Sarvam key from the private repo).
+4. Render: `cd tools && python3 make_stick.py stick/specs/<id>.py /tmp/<id>.mp4`, check 8 frames, fix overlaps.
+5. Copy to `assets/<date>/<id>.mp4`, commit, push, check the raw URL returns 200, then create the Buffer post (customScheduled, IST offset, music credit in caption).
+Scene types for short Reels (tools/stick/web/rl4.js): `pov` (lines, who, e1, e2), `callmin` (m0, m, tiles, muted, bubbles, keys, emojis), `tagend` (big, loopMin), `ivnum` (n, sub), `ivask` (q), `ivanswer` (ok, a, key, items[[emoji,label,word]]), `acfight`; plus everything in rl.js/rl2.js/rl3.js and the generic `cta` (emojis, l1, l2).
