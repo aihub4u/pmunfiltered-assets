@@ -103,3 +103,10 @@ These refine the VIRAL FORMAT section; where they conflict with older lines, the
 8. **Cuts snap to the music beat** automatically (make_stick.py, `beat_snap`, default on).
 9. **Read Insights honestly on Sundays:** shares per reach, average watch time vs length, follows per Reel. High views with no follows means the topic was not clear.
 10. **Trial Reels:** once the account passes 1,000 followers, test risky Reels as Trial Reels first (Raj does this in the app).
+
+## Remotion motion kit (from 2 Dec, pilot: College to PM Ep1)
+- Project: tools/remotion. Kit: src/kit/kit.tsx (Camera push/drift/shake/punch, Pop, SlideIn, Kinetic type, Typewriter, Draw-on paths, Stamp, Sticker, Card, Pill, Confetti, Ring, SpeedLines, Sfx), figure.tsx (posable SVG stick figure + accessories), frame.tsx (whip/zoom/slideUp/circle/glitch transitions, flash cuts, karaoke captions, series progress bar, brand bug).
+- SFX are synthesised by make_sfx.py (no downloads). Music from tools/music.
+- Build: voice lines via cloud task -> `python3 build_timing.py <id> ../scripts/<id>.json ../../review/<id>-vo captions/<id>.json` -> `CONC=2 node render.mjs <CompId> out.mp4` -> ffmpeg loudnorm I=-14.
+- Stills for layout QA: `node render.mjs <CompId> --stills 10,50,90 /tmp/st`.
+- Rules: something moves every frame, a new visual beat every 1-2 s, SFX on every cut/pop, hook readable from frame 0, captions in Roman script at y 1395.
