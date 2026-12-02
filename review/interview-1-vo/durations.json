@@ -1,0 +1,44 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.147,
+  "text": "PM interview question number one. Ninety percent people get this wrong."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.557,
+  "text": "Your stakeholder disagrees with your plan. What will you do?"
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.129,
+  "text": "Wrong answer: I will convince them."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 4.027,
+  "text": "Right answer: first understand their concern. Then show data, not opinions."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.53,
+  "text": "Find the common goal. And escalate only as the last option."
+ },
+ {
+  "i": 5,
+  "file": "vo_05.wav",
+  "secs": 3.025,
+  "text": "Same as winning the AC temperature fight with Papa: data, not drama."
+ },
+ {
+  "i": 6,
+  "file": "vo_06.wav",
+  "secs": 1.234,
+  "text": "Follow for question number two tomorrow."
+ }
+]

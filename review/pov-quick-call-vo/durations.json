@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.027,
+  "text": "POV: client says, बस पाँच minute का quick call है."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 3.853,
+  "text": "Minute one: hello, can you hear me? Minute ten: you're on mute."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.298,
+  "text": "Minute thirty: let's also discuss next quarter."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 2.343,
+  "text": "Minute fifty-eight: okay, let's connect again tomorrow."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 1.863,
+  "text": "Tag the colleague who still believes in quick calls."
+ }
+]
