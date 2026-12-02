@@ -110,3 +110,10 @@ These refine the VIRAL FORMAT section; where they conflict with older lines, the
 - Build: voice lines via cloud task -> `python3 build_timing.py <id> ../scripts/<id>.json ../../review/<id>-vo captions/<id>.json` -> `CONC=2 node render.mjs <CompId> out.mp4` -> ffmpeg loudnorm I=-14.
 - Stills for layout QA: `node render.mjs <CompId> --stills 10,50,90 /tmp/st`.
 - Rules: something moves every frame, a new visual beat every 1-2 s, SFX on every cut/pop, hook readable from frame 0, captions in Roman script at y 1395.
+
+## Lead magnet + follow gate (from 2 Dec)
+- Promise everywhere: "College to PM: one step a day, with jokes."
+- Free guide: guides/college-to-pm-playbook.pdf (public link: https://github.com/aihub4u/pmunfiltered-assets/blob/main/guides/college-to-pm-playbook.pdf). Rebuild with guides/build_pdf.py.
+- Comment keyword: PM. Delivery is done by ManyChat (set up by Raj), followers only.
+- EVERY Reel caption (not only the series) ends with: "Comment PM and I'll DM you the free College to PM Playbook (followers only)."
+- EVERY Reel ends on a save-worthy card (checklist, template, comparison) before the CTA. Table of cards for the series is in the College to PM doc.
