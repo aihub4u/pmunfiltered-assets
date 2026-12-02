@@ -44,7 +44,7 @@ const RL5 = {
     if (sc.reactor) { const rx = sc.reactor; const ph = (rx.keys || []).filter(k => lt > beat(sc, k, .5)).length; const f = (rx.faces || [])[Math.min(ph, (rx.faces || []).length - 1)] || { eyes: 'normal', mouth: 'flat' };
       stick(PMC, { x: 540, y: 1700, s: 900, face: f, arms: { L: [.3, -.1], R: { ik: [.13, -.83], bend: -1 } }, shadow: false, prop: (c, k, p) => { if (k === 'R') { c.save(); c.translate(p[0], p[1]); c.scale(1 / 900, 1 / 900); drawPhone(c, 14, -40, .8, .2); c.restore(); } } }); }
     if (sc.headline) { ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); label(ctx, sc.headline, 540, 300, 64, AMBER, NAVYC, 1, -.03); ctx.restore(); }
-    if (sc.timeTag && lt > beat(sc, sc.timeTag[1], .5)) label(ctx, sc.timeTag[0], 540, 980, 50, '#fff', NAVYC, popIn(lt, beat(sc, sc.timeTag[1], .5)), .03);
+    if (sc.timeTag && lt > beat(sc, sc.timeTag[1], .5)) label(ctx, sc.timeTag[0], 540, 720, 50, '#fff', NAVYC, popIn(lt, beat(sc, sc.timeTag[1], .5)), .03);
     if (sc.stamp && lt > (sc.stampKey ? beat(sc, sc.stampKey, .7) : d * .7)) stamp(ctx, 540, 1060, .65 * popIn(lt, sc.stampKey ? beat(sc, sc.stampKey, .7) : d * .7), sc.stamp, sc.stampCol || CORL);
   },
 };
