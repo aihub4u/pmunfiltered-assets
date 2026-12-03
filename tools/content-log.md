@@ -38,3 +38,4 @@
 | 2026-11-30 | 07:00/15:30 | carousel | c1-raid-log, c2-raci | Captions rewritten (29 Nov): family trip RAID log; "doodh kaun laayega" RACI |
 | 2026-12-02 | 14:02 | short-reel | pov-quick-call | POV "bas 5 minute ka quick call", 15 s, viral format (posted early on request; 17:00 slot left empty) |
 | 2026-12-02 | 20:30 | short-reel | interview-1 | PM Interview Question No. 1: stakeholder disagrees (AC fight with Papa), 21 s. Moved to 2 Dec 20:30 on request. NEXT in series: No. 2 on 3 Dec 08:00 (slot is empty, the nightly job must fill it) |
+- 3 Dec 15:30 IST: SWAPPED manager-hi (rejected by Raj) for College to PM Ep1 (Remotion, 33 s, BOSS vs PM save card, Comment PM CTA). Buffer post 6b1037c957338ac70ade39f6, now automatic publishing. Caption promises "Step 2 tomorrow" -> Ep2 must be in the 4 Dec 15:30 slot.
