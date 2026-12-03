@@ -208,6 +208,17 @@ export default {
   async fetch(req, env) {
     const url = new URL(req.url);
     if (url.pathname === '/privacy') return new Response(PRIVACY, { headers: { 'content-type': 'text/html; charset=utf-8' } });
+    if (url.pathname === '/playbook' || url.pathname === '/playbook.pdf') {
+      // serve the guide as a real PDF that opens straight in the Instagram in-app browser
+      const src = 'https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/guides/college-to-pm-playbook.pdf';
+      const r = await fetch(src, { cf: { cacheTtl: 3600, cacheEverything: true } });
+      if (!r.ok) return Response.redirect(src, 302);
+      return new Response(r.body, { headers: {
+        'content-type': 'application/pdf',
+        'content-disposition': 'inline; filename="College-to-PM-Playbook.pdf"',
+        'cache-control': 'public, max-age=3600',
+      } });
+    }
     if (url.pathname === '/status') {
       if (url.searchParams.get('key') !== env.VERIFY_TOKEN) return new Response('forbidden', { status: 403 });
       return statusPage(env);
