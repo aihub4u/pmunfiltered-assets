@@ -1,0 +1,29 @@
+[
+ {
+  "slot": "07:00",
+  "dueAt": "2026-12-04T07:00:00+05:30",
+  "type": "carousel",
+  "id": "risk-register-shifting",
+  "caption": "Shifting house is the most honest risk register in India. Nobody writes it, and then Mummy's dinner set breaks 📦😅\n\nProject manager tip: a risk register needs just 6 columns.\n📺 Risk: the TV might crack\n🧻 Cause: packers wrap it in one old bedsheet\n🎲 Probability: high (glass + packers)\n💥 Impact: very high (it's Mummy's dinner set)\n🙋 Owner: one person, not \"sab dekh lenge\"\n🚗 Response: carry the TV in your own car\n\nReview it every week. The lift always breaks on shifting day.\n\nSend this to the friend who is shifting flats this month 👇\n\n#projectmanagement #projectmanager #riskmanagement #pmlife #corporatehumor",
+  "images": [
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-04/risk-register-shifting-01.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-04/risk-register-shifting-02.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-04/risk-register-shifting-03.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-04/risk-register-shifting-04.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-04/risk-register-shifting-05.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-04/risk-register-shifting-06.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-04/risk-register-shifting-07.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-04/risk-register-shifting-08.jpg"
+  ],
+  "alts": [
+   "Shifting house? You already made a risk register.",
+   "A risk has not happened yet",
+   "Risk and cause",
+   "Probability and impact",
+   "One owner per risk",
+   "The response",
+   "Review it every week",
+   "Make the register before shifting day. Save this."
+  ]
+ }
+]

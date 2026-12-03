@@ -1,0 +1,44 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.243,
+  "text": "PM interview question number three. Two developers are fighting. What do you do?"
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.292,
+  "text": "Two seniors disagree on the design, and the sprint is stuck."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.254,
+  "text": "Wrong answer: ignore it. अपने आप ठीक हो जाएगा."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.04,
+  "text": "Right answer: talk to each one separately first, and really listen."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 3.679,
+  "text": "Then bring them together, compare options against the project goal, and decide with a date."
+ },
+ {
+  "i": 5,
+  "file": "vo_05.wav",
+  "secs": 3.518,
+  "text": "Same as Mummy with the TV remote: cartoons till eight, then cricket. Fight over."
+ },
+ {
+  "i": 6,
+  "file": "vo_06.wav",
+  "secs": 1.909,
+  "text": "Question number four tomorrow. Follow."
+ }
+]

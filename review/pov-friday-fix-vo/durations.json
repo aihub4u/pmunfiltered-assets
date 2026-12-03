@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 4.966,
+  "text": "POV: Friday, six forty-five PM. Client says: bas एक small fix, production में."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.387,
+  "text": "It's a ten minute change. Testing? Monday को कर लेंगे."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.232,
+  "text": "Eleven PM: login is down, and the whole team is on a call."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.111,
+  "text": "PM rule: no Friday evening release without testing and a rollback plan."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.362,
+  "text": "Send this to the developer whose weekend just got cancelled."
+ }
+]
