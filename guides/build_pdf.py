@@ -28,7 +28,7 @@ strong { color: #0F1B2D; }
 a { color: #C2410C; text-decoration: none; font-weight: 700; }
 .end { margin-top: 10mm; background: #FFB020; border-radius: 4mm; padding: 6mm 8mm; font-weight: 800; font-size: 13pt; page-break-inside: avoid; }
 """
-html = f"""<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body>
+html = f"""<!doctype html><html><head><meta charset="utf-8"><title>College to PM Playbook · PM Unfiltered</title><style>{css}</style></head><body>
 <div class="cover"><div class="burst"></div><span class="tag">FREE GUIDE</span>
 <h1>{title}</h1><p>{sub}</p>
 <div class="steps">{''.join(f'<div>{i}</div>' for i in range(1, 11))}</div>
