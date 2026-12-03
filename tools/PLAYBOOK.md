@@ -119,6 +119,7 @@ These refine the VIRAL FORMAT section; where they conflict with older lines, the
 - EVERY Reel ends on a save-worthy card (checklist, template, comparison) before the CTA. Table of cards for the series is in the College to PM doc.
 
 ## Comment-to-DM status (2 Dec, 19:40 IST)
+- DM link changed 3 Dec to https://pmu-dm-bot.nikkuraj786.workers.dev/playbook (opens the PDF directly; sending the file itself = InstantDM paid "PDF" option).
 - LIVE via InstantDM (free plan; 7-day Pro trial until ~9 Dec, then Free = 500 DMs/month). Global automation on ALL posts, keywords "PM" and "playbook", 4 rotating public replies, follow gate ON ("Followers-only playbook" message + "Started following you" button), DM = playbook link + "Step 2 tomorrow".
 - CHECK ON 9 DEC: does the follow gate still work after the trial ends (pricing page lists it as paid)? If not, the DM still goes out without the gate.
 - Own bot (tools/dm-bot) deployed on Cloudflare (pmu-dm-bot.nikkuraj786.workers.dev, KV pmu-bot, VERIFY_TOKEN set, cron REMOVED). Meta app "PM Unfiltered Bot" id 1466573221584610 created (unified login). Blocked on Meta App Review + business verification for Advanced Access. Bot code must be adapted to graph.facebook.com (Facebook-login API) before use. Re-add cron only after approval.
