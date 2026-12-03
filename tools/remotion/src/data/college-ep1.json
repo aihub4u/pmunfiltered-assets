@@ -1,6 +1,6 @@
 {
  "fps": 30,
- "total": 909,
+ "total": 885,
  "scenes": [
   {
    "start": 0,
@@ -40,7 +40,7 @@
   },
   {
    "start": 783,
-   "dur": 126,
+   "dur": 102,
    "vo_at": 789,
    "vo": "vo/college-ep1/vo_06.wav"
   }

@@ -243,6 +243,46 @@ const Outro: React.FC<{D: number}> = ({D}) => {
   );
 };
 
+
+// ---------- Scene 7: save card (no voice) ----------
+export const SAVE_DUR = 105;
+const SaveCard: React.FC<{D: number}> = ({D}) => {
+  const f = useCurrentFrame();
+  const rows: [string, string][] = [['Gives orders', 'Removes blockers'], ['Asks "why late?"', 'Asks "what\'s blocking you?"'], ['Owns the title', 'Owns the outcome']];
+  return (
+    <>
+      <Camera dur={D} zoom={[1.0, 1.04]}>
+        <PaperBG tint="#FFF6E6" />
+        <Pop delay={2} x={540} y={250}><Pill text="📌 SAVE THIS" size={56} /></Pop>
+        <Kinetic text="BOSS vs PM" y={330} size={150} color={C.navy} hi={['PM']} hiColor={C.green} drop={0} delay={4} />
+        <div style={{position: 'absolute', left: 70, top: 560, width: 940}}>
+          <div style={{display: 'flex', gap: 20, marginBottom: 18}}>
+            <div style={{flex: 1, textAlign: 'center', fontFamily: FONT, fontWeight: 900, fontSize: 52, color: C.coral}}>BOSS 👔</div>
+            <div style={{flex: 1, textAlign: 'center', fontFamily: FONT, fontWeight: 900, fontSize: 52, color: C.green}}>PM 📋</div>
+          </div>
+          {rows.map(([b, p], i) => {
+            const st = 14 + i * 9; const o = interpolate(f, [st, st + 6], [0, 1], clamp); const x = interpolate(f, [st, st + 8], [60, 0], {...clamp, easing: Easing.out(Easing.back(2))});
+            return (
+              <div key={i} style={{display: 'flex', gap: 20, marginBottom: 20, opacity: o, transform: `translateX(${x}px)`}}>
+                <div style={{flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', background: C.white, border: `6px solid ${C.navy}`, borderRadius: 26, padding: '26px 20px', fontFamily: FONT, fontWeight: 800, fontSize: 44, color: C.navy, textAlign: 'center', textDecoration: f > st + 10 ? 'line-through' : 'none', textDecorationColor: C.coral, textDecorationThickness: 6, boxShadow: '0 10px 0 rgba(15,27,45,0.15)'}}>{b}</div>
+                <div style={{flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center', background: C.green, border: `6px solid ${C.navy}`, borderRadius: 26, padding: '26px 20px', fontFamily: FONT, fontWeight: 900, fontSize: 44, color: C.white, textAlign: 'center', boxShadow: '0 10px 0 rgba(15,27,45,0.15)'}}>✓ {p}</div>
+              </div>
+            );
+          })}
+        </div>
+        <Pop delay={48} x={540} y={1400}>
+          <div style={{background: C.navy, color: C.white, borderRadius: 34, padding: '30px 46px', width: 880, boxSizing: 'border-box', fontFamily: FONT, fontWeight: 900, fontSize: 58, textAlign: 'center', boxShadow: '0 14px 0 rgba(0,0,0,0.25)'}}>
+            Comment <span style={{color: C.amber}}>PM</span> for the free<br />College to PM Playbook 📘
+          </div>
+        </Pop>
+      </Camera>
+      <Sfx at={2} name="pop" /><Sfx at={4} name="stamp" vol={0.5} />
+      {rows.map((_, i) => <Sfx key={i} at={14 + i * 9} name="click" vol={0.5} />)}
+      <Sfx at={48} name="ding" vol={0.45} />
+    </>
+  );
+};
+
 const SCENES: {C: React.FC<{D: number}>; enter: Tr; exit: Tr; dark: boolean}[] = [
   {C: Hook, enter: 'none', exit: 'whip', dark: true},
   {C: Myth, enter: 'whip', exit: 'zoom', dark: true},
@@ -250,7 +290,7 @@ const SCENES: {C: React.FC<{D: number}>; enter: Tr; exit: Tr; dark: boolean}[] =
   {C: Chaos, enter: 'whip', exit: 'slideUp', dark: false},
   {C: Build, enter: 'slideUp', exit: 'none', dark: false},
   {C: Action, enter: 'circle', exit: 'zoom', dark: true},
-  {C: Outro, enter: 'zoom', exit: 'none', dark: true},
+  {C: Outro, enter: 'zoom', exit: 'zoom', dark: true},
 ];
 
 export const CollegeEp1: React.FC = () => {
@@ -268,7 +308,12 @@ export const CollegeEp1: React.FC = () => {
           </Sequence>
         );
       })}
-      <Flash at={cuts} />
+      <Sequence from={T.total} durationInFrames={SAVE_DUR}>
+        <SceneWrap dur={SAVE_DUR} enter="zoom"><SaveCard D={SAVE_DUR} /></SceneWrap>
+        <Bug dark={false} />
+      </Sequence>
+      <Sfx at={T.total - 4} name="whoosh_down" vol={0.45} />
+      <Flash at={[...cuts, T.total]} />
       {cuts.map((c, i) => <Sfx key={i} at={c - 4} name={SCENES[i + 1].enter === 'zoom' ? 'whoosh_down' : 'whoosh'} vol={0.45} />)}
       <Captions words={T.words as any} />
       {T.hasVo && T.scenes.map((s, i) => (

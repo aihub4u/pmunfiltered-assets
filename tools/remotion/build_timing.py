@@ -8,7 +8,7 @@ FPS = 30
 LEAD = 0.20      # seconds of silence before each line starts inside its scene
 PAD = 0.30       # seconds after line ends before cut
 FIRST_EXTRA = 0.25
-LAST_HOLD = 1.4
+LAST_HOLD = 0.6
 
 eid, script = sys.argv[1], sys.argv[2]
 vo_dir = sys.argv[3] if len(sys.argv) > 3 else ""
