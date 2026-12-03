@@ -123,3 +123,7 @@ These refine the VIRAL FORMAT section; where they conflict with older lines, the
 - LIVE via InstantDM (free plan; 7-day Pro trial until ~9 Dec, then Free = 500 DMs/month). Global automation on ALL posts, keywords "PM" and "playbook", 4 rotating public replies, follow gate ON ("Followers-only playbook" message + "Started following you" button), DM = playbook link + "Step 2 tomorrow".
 - CHECK ON 9 DEC: does the follow gate still work after the trial ends (pricing page lists it as paid)? If not, the DM still goes out without the gate.
 - Own bot (tools/dm-bot) deployed on Cloudflare (pmu-dm-bot.nikkuraj786.workers.dev, KV pmu-bot, VERIFY_TOKEN set, cron REMOVED). Meta app "PM Unfiltered Bot" id 1466573221584610 created (unified login). Blocked on Meta App Review + business verification for Advanced Access. Bot code must be adapted to graph.facebook.com (Facebook-login API) before use. Re-add cron only after approval.
+
+## 15:30 slot = College to PM series (from 3 Dec)
+- 15:30 is now the daily College to PM episode (Remotion, voiced, save card, automatic publishing). It is built in Raj's main session, not by the nightly job. If 15:30 is already filled in Buffer, the nightly job must leave it alone.
+- NEVER use the "manager-hi" Reel/script (rejected by Raj on 2 Dec).
