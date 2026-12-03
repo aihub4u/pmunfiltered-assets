@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 4.32,
+  "text": "College to PM, step two. Truth: almost nobody hires a fresher as a project manager."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 4.105,
+  "text": "Like nobody makes you captain in your first cricket match. पहले fielding करो. You enter through a side door."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 4.407,
+  "text": "Door one: project coordinator or PMO analyst. You run the trackers, notes and reports."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 5.383,
+  "text": "Door two: business analyst, scrum team member, or a dev or QA role. You learn how projects really move."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 5.844,
+  "text": "This week: search project coordinator fresher on job sites. Save ten job descriptions, and note the skills that repeat."
+ },
+ {
+  "i": 5,
+  "file": "vo_05.wav",
+  "secs": 2.2,
+  "text": "Step three tomorrow: those exact skills."
+ }
+]
