@@ -1,0 +1,29 @@
+[
+ {
+  "slot": "07:00",
+  "dueAt": "2026-12-05T07:00:00+05:30",
+  "type": "carousel",
+  "id": "critical-path-road-trip",
+  "caption": "Every family road trip has a critical path. Nobody draws it, and then Papa's \"5 minute\" chai stop becomes 40 minutes 🚗☕😅\n\nProject manager tip: the critical path is the longest chain of tasks that depend on each other.\n🔧 Car service late = whole trip late (critical)\n👵 Pick up Nani only after the car is back (dependency)\n🍿 Snacks can wait 2 hours (slack)\n☕ Dhaba stop on the critical path = everyone reaches late\n\nAt work: list tasks, map dependencies, find the longest chain, track it daily.\n\nSend this to the friend who plans every family trip 👇\n\n#projectmanagement #projectmanager #criticalpath #pmlife #corporatehumor",
+  "images": [
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-05/critical-path-road-trip-01.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-05/critical-path-road-trip-02.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-05/critical-path-road-trip-03.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-05/critical-path-road-trip-04.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-05/critical-path-road-trip-05.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-05/critical-path-road-trip-06.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-05/critical-path-road-trip-07.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-05/critical-path-road-trip-08.jpg"
+  ],
+  "alts": [
+   "Family road trip? That's a critical path.",
+   "What is a critical path?",
+   "List every task",
+   "Map the dependencies",
+   "Find the longest chain",
+   "Slack = breathing room",
+   "The \"5 minute\" dhaba stop",
+   "Watch the critical path, not every task. Save this."
+  ]
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 4.194,
+  "text": "PM interview question number four. Your team member says yes to everything, and delivers nothing."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.177,
+  "text": "Standup: हो जाएगा. Friday: still pending."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 1.986,
+  "text": "Wrong answer: shout at him in the team call."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 4.308,
+  "text": "Right answer: a private one on one. Ask why: overload, unclear task, or fear."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 3.484,
+  "text": "Then break the work into small tasks with dates, and make no a safe answer."
+ },
+ {
+  "i": 5,
+  "file": "vo_05.wav",
+  "secs": 3.424,
+  "text": "Like the cousin who says मैं कर दूँगा. Ask for a date, and tickets are booked by Sunday."
+ },
+ {
+  "i": 6,
+  "file": "vo_06.wav",
+  "secs": 1.816,
+  "text": "Question number five tomorrow. Follow."
+ }
+]
