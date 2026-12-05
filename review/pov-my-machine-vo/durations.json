@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.663,
+  "text": "POV: the client reports a bug, and the developer says: मेरी machine पे तो चल रहा है."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 3.245,
+  "text": "Tester: it fails on staging too. Developer: cache clear करो."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.565,
+  "text": "Two days later: the config was different on every server."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 4.125,
+  "text": "PM rule: same config everywhere, and every bug report with steps and a screenshot."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.134,
+  "text": "Send this to the developer whose machine is always fine."
+ }
+]

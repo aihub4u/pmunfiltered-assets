@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.253,
+  "text": "Corporate dictionary, part two. Let's circle back means: भूल जाओ."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.19,
+  "text": "Gentle reminder means: तीसरी बार पूछ रहा हूँ."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.206,
+  "text": "Will revert by EOD means: maybe Monday."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 2.401,
+  "text": "As discussed means: we never discussed this."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.711,
+  "text": "PM version: say what you need, from whom, and by when."
+ },
+ {
+  "i": 5,
+  "file": "vo_05.wav",
+  "secs": 2.124,
+  "text": "Send this to the colleague who sends gentle reminders."
+ }
+]

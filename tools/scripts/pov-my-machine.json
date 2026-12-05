@@ -1,0 +1,7 @@
+[
+ "POV: the client reports a bug, and the developer says: मेरी machine पे तो चल रहा है.",
+ "Tester: it fails on staging too. Developer: cache clear करो.",
+ "Two days later: the config was different on every server.",
+ "PM rule: same config everywhere, and every bug report with steps and a screenshot.",
+ "Send this to the developer whose machine is always fine."
+]

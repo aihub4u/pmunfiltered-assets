@@ -1,0 +1,44 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 4.153,
+  "text": "PM interview question number five. The client wants a new feature, after UAT sign-off."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.736,
+  "text": "Go-live is Monday. Client says: बस ये भी add कर दो."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.304,
+  "text": "Wrong answer: yes sir, हो जाएगा. And the team works all weekend."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 4.27,
+  "text": "Right answer: log it as a change request, and check the impact on time, cost and risk."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.909,
+  "text": "Then the client chooses: add it in phase two, or move the date."
+ },
+ {
+  "i": 5,
+  "file": "vo_05.wav",
+  "secs": 3.313,
+  "text": "Like adding paneer after the sabzi is cooked. ठीक है, but dinner is at nine now."
+ },
+ {
+  "i": 6,
+  "file": "vo_06.wav",
+  "secs": 1.575,
+  "text": "Question number six tomorrow. Follow."
+ }
+]

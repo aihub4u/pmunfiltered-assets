@@ -1,0 +1,29 @@
+[
+ {
+  "slot": "07:00",
+  "dueAt": "2026-12-06T07:00:00+05:30",
+  "type": "carousel",
+  "id": "wip-limit-kitchen",
+  "caption": "Kanban WIP limit explained by Mummy's kitchen: 4 burners, so only 4 dishes cook at once. Nobody argues with the stove 🍳😅\n\nProject manager tip: a WIP limit caps how many tasks are in progress at the same time.\n🔥 4 burners = In progress: max 4\n🍛 Dal done first, then the kheer gets a burner = finish before you start\n🥘 9 dishes on 4 burners = everything half cooked at 8 PM\n🧆 Papa's \"pakode bhi\" = swap a task, don't stack one\n\nAt work: draw the board, put a number on each column, and stop pulling new tickets when it's full.\n\nSend this to the teammate with 9 tickets \"in progress\" 👇\n\n#projectmanagement #projectmanager #kanban #agile #pmlife",
+  "images": [
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-06/wip-limit-kitchen-01.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-06/wip-limit-kitchen-02.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-06/wip-limit-kitchen-03.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-06/wip-limit-kitchen-04.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-06/wip-limit-kitchen-05.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-06/wip-limit-kitchen-06.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-06/wip-limit-kitchen-07.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-06/wip-limit-kitchen-08.jpg"
+  ],
+  "alts": [
+   "Mummy's kitchen has a WIP limit. Your sprint doesn't.",
+   "What is a WIP limit?",
+   "Start everything, finish nothing",
+   "Draw the board",
+   "Put a number on each column",
+   "Stop starting, start finishing",
+   "The \"bas ek aur\" request",
+   "Fewer tasks in progress. More tasks done. Save this."
+  ]
+ }
+]
