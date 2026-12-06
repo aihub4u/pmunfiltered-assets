@@ -1,10 +1,17 @@
 # Topic bank (mark used topics in content-log.md, not here)
 
+## Next week's mix (from the 6 Dec weekly review)
+- 15:30 / 17:00: lean on POV chat stories about office situations (best shares). Week target: 4 POV chats, 2 desi family, 1 corporate dictionary.
+- POV chats: pick situations people forward as a "receipt" in a team group (Friday deploy, standup, client WhatsApp at night, "quick call").
+- Interview series: keep daily, but aim for 18-22 s and show the wrong answer by second 3 and the right answer by second 7 (avg watch is about 6 s).
+- 07:00 carousel: reach stays at 3-5 per post. Keep it simple; Raj to decide whether the 07:00 slot should become a 4th Reel.
+- Used this week: stakeholder map, risk register, critical path, WIP limit, cost baseline (carousels); interview 1-6 topics; Friday fix, my machine, Monday standup (POV).
+
 ## Reels: scenarios and relatable
 - Client: "Ye toh scope mein tha na?" (when it wasn't)
 - Manager asks for "quick estimate" in the corridor
 - Dev: "Mere machine pe toh chal raha hai"
-- Monday standup vs Friday standup
+- Monday standup vs Friday standup (done 7 Dec as POV)
 - Status meeting that should have been an email
 - Client changes requirement after UAT sign-off
 - "Can we go live tomorrow?" on Thursday evening
