@@ -1,0 +1,29 @@
+[
+ {
+  "slot": "07:00",
+  "dueAt": "2026-12-07T07:00:00+05:30",
+  "type": "carousel",
+  "id": "budget-baseline-home",
+  "caption": "Cost baseline vs actuals, explained by Mummy's monthly diary. She tracked variance before it was cool 📒😅\n\nProject manager tip: the baseline is the approved plan. Every actual gets compared against it.\n📒 Diary on the 1st = cost baseline\n🧾 Sunday-night bills = weekly actuals\n⛽ Petrol over plan by the 10th = variance, act now\n✏️ Rewriting the diary after Diwali shopping = not allowed, raise a change request\n\nAt work: plan line by line, track actuals weekly, and flag the variance before finance does.\n\nSend this to the friend who says \"pata nahi paisa kahan gaya\" every month 👇\n\n#projectmanagement #projectmanager #budgeting #pmlife #costmanagement",
+  "images": [
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-07/budget-baseline-home-01.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-07/budget-baseline-home-02.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-07/budget-baseline-home-03.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-07/budget-baseline-home-04.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-07/budget-baseline-home-05.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-07/budget-baseline-home-06.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-07/budget-baseline-home-07.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-07/budget-baseline-home-08.jpg"
+  ],
+  "alts": [
+   "Mummy's monthly diary is a cost baseline.",
+   "What is a cost baseline?",
+   "\"Pata nahi paisa kahan gaya\"",
+   "Write the plan, line by line",
+   "Track actuals every week",
+   "Read the variance early",
+   "Don't quietly edit the plan",
+   "Plan. Track. Compare. Act early. Save this."
+  ]
+ }
+]

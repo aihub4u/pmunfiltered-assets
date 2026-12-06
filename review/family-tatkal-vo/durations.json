@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 2.933,
+  "text": "Tatkal opens at ten. Papa is ready at nine fifty, with three phones."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.391,
+  "text": "Details saved. Payment ready. Mummy on standby."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.758,
+  "text": "Ten o'clock: phone one hangs. Phone two? Ticket confirmed."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.498,
+  "text": "PM lesson: a go-live needs a cutover checklist, and a backup plan."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.455,
+  "text": "Send this to the friend whose Papa books Tatkal like a war room."
+ }
+]

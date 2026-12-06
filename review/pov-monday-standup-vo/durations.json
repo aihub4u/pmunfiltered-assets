@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 2.78,
+  "text": "POV: Monday standup. What did you do yesterday? It was Sunday."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.681,
+  "text": "So you say: same as Friday. Working on it. Almost done."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.222,
+  "text": "Blockers? None. Ten minutes later: the build is broken since Friday."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 2.759,
+  "text": "PM rule: done, next, blocker. Blocker first."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 1.688,
+  "text": "Send this to the colleague who is always almost done."
+ }
+]
