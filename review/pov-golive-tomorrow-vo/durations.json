@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.338,
+  "text": "POV: Thursday, seven PM. Client asks: can we go live tomorrow?"
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.215,
+  "text": "Testing is half done. UAT has not even started."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.589,
+  "text": "And your manager replies before you: sure, हो जाएगा!"
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 4.038,
+  "text": "PM rule: go-live needs testing done, UAT sign-off, and a rollback plan."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.312,
+  "text": "Send this to the manager who says yes before asking the team."
+ }
+]

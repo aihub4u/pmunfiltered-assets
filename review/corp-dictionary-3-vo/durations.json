@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.982,
+  "text": "Corporate dictionary, appraisal edition. Proactive means: started working in November."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.59,
+  "text": "Above and beyond means: replied to one email on Sunday."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.519,
+  "text": "Let's align offline means: the rating is already decided."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 2.941,
+  "text": "Meets expectations means: बहुत अच्छा, but no budget."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.966,
+  "text": "PM version: keep a win log every week, with proof."
+ },
+ {
+  "i": 5,
+  "file": "vo_05.wav",
+  "secs": 1.991,
+  "text": "Send this to the colleague who became proactive this month."
+ }
+]

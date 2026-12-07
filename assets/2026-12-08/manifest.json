@@ -1,0 +1,29 @@
+[
+ {
+  "slot": "07:00",
+  "dueAt": "2026-12-08T07:00:00+05:30",
+  "type": "carousel",
+  "id": "dependency-guests-dinner",
+  "caption": "Guests at 8. Gas cylinder ends at 7:45. Every Indian kitchen has lived this project management lesson 🔥😅\n\nDependency management, explained by dinner for guests:\n🍲 Paneer waits for the gravy, gravy waits for the gas = dependencies\n🥘 Kadhai still at the neighbour's = external dependency, needs an owner\n🧯 Spare cylinder booked last week = plan B\n⏰ Finding out at 7:45 = what happens when nobody lists them\n\nAt work: list what every task needs, give outside dependencies an owner and a date, and check them every week.\n\nSend this to the friend who always remembers the cylinder at the last minute 👇\n\n#projectmanagement #projectmanager #dependencies #pmlife #planning",
+  "images": [
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-08/dependency-guests-dinner-01.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-08/dependency-guests-dinner-02.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-08/dependency-guests-dinner-03.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-08/dependency-guests-dinner-04.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-08/dependency-guests-dinner-05.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-08/dependency-guests-dinner-06.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-08/dependency-guests-dinner-07.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-08/dependency-guests-dinner-08.jpg"
+  ],
+  "alts": [
+   "Guests at 8. Gas cylinder ends at 7:45.",
+   "What is a dependency?",
+   "The 7:45 PM surprise",
+   "List what each dish needs",
+   "Mark the outside ones",
+   "Keep a plan B ready",
+   "Don't discover it at 7:45",
+   "List it. Own it. Check it early. Save this."
+  ]
+ }
+]
