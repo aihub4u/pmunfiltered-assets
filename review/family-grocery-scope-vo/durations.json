@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.0,
+  "text": "Mummy sends Papa to the market with five items. Clear scope."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 4.085,
+  "text": "Papa comes back with nine things. Jalebi, a new torch... but no धनिया."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.737,
+  "text": "Mummy checks every item in front of him. That's UAT. Failed."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.911,
+  "text": "PM lesson: write the requirements, must-haves first, and check before sign-off."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.463,
+  "text": "Send this to the friend whose Papa always forgets the dhaniya."
+ }
+]

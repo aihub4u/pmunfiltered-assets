@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.466,
+  "text": "POV: one hour meeting invite. Twelve people. Agenda: sync."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.145,
+  "text": "Forty five minutes in, nobody knows why we are here."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.358,
+  "text": "Final decision: let's schedule another meeting. वाह."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 2.939,
+  "text": "PM rule: no agenda, no decision needed? Send an email."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.47,
+  "text": "Send this to the colleague who books one hour for a five minute update."
+ }
+]
