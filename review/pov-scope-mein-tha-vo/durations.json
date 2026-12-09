@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.015,
+  "text": "POV: UAT day. Client says: this was in scope, ना?"
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.316,
+  "text": "You open the signed scope document. It was not."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.226,
+  "text": "Client: but it's a small thing. Just add it. बस."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.999,
+  "text": "PM rule: show the signed scope, then raise a change request with time and cost."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.016,
+  "text": "Send this to the colleague who keeps the signed scope ready."
+ }
+]

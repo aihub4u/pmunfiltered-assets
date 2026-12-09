@@ -1,0 +1,29 @@
+[
+ {
+  "slot": "07:00",
+  "dueAt": "2026-12-10T07:00:00+05:30",
+  "type": "carousel",
+  "id": "wbs-school-project",
+  "caption": "9 PM: \"Papa, science model kal submit karna hai.\" Every Indian home has run this project at least once 😅🌋\n\nWork breakdown structure, explained by the school project the night before:\n📝 Chart paper, clay, labels, printouts = small pieces, not \"make a volcano\"\n🏪 Shop closes at 10 = do the outside dependency first\n✂️ Mummy cuts, Papa glues, kid writes his name = one owner per piece\n⏰ 10:30 model stands, 11:30 labels done = checkpoints\n\nAt work: break features into 1 to 2 day tasks, give each one owner, and check early.\n\nSend this to the friend whose parents still make his projects 👇\n\n#projectmanagement #projectmanager #wbs #planning #pmlife",
+  "images": [
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-10/wbs-school-project-01.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-10/wbs-school-project-02.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-10/wbs-school-project-03.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-10/wbs-school-project-04.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-10/wbs-school-project-05.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-10/wbs-school-project-06.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-10/wbs-school-project-07.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-10/wbs-school-project-08.jpg"
+  ],
+  "alts": [
+   "9 PM: \"Papa, science model kal submit karna hai.\"",
+   "What is a work breakdown?",
+   "Break it into pieces",
+   "Find what can't wait",
+   "One owner per piece",
+   "Small checkpoints",
+   "Small pieces. One owner. Early check.",
+   "Break it down. Save this."
+  ]
+ }
+]
