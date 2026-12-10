@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.749,
+  "text": "POV: sprint day seven. Product owner says: small change in priority."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 3.539,
+  "text": "Drop everything. New feature for Friday's demo. Old work also चाहिए."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.396,
+  "text": "Board: eight tasks in progress, zero done. Team: बस."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 4.73,
+  "text": "PM rule: sprint goal stays fixed. Swap, don't stack. New work goes to the next sprint."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 1.868,
+  "text": "Send this to the product owner with small changes."
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.951,
+  "text": "Corporate dictionary, Friday edition. Minor issue means: production is down."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 1.994,
+  "text": "Just a heads up means: it is already your problem."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.633,
+  "text": "Let's pick it up on Monday means: you are working this weekend."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 2.382,
+  "text": "We are almost there means: we have not started. चलो."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 3.826,
+  "text": "PM version: say the impact, the owner, and the next update time."
+ },
+ {
+  "i": 5,
+  "file": "vo_05.wav",
+  "secs": 1.648,
+  "text": "Send this to the colleague who said minor issue today."
+ }
+]
