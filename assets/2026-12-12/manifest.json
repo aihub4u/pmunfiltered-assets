@@ -1,0 +1,29 @@
+[
+ {
+  "slot": "07:00",
+  "dueAt": "2026-12-12T07:00:00+05:30",
+  "type": "carousel",
+  "id": "decision-log-family-trip",
+  "caption": "Family trip to Shimla. Day 2, freezing: \"Goa kyun nahi gaye?\" And nobody remembers who decided 🥶😅\n\nA decision log, explained by the family trip:\n✅ \"Shimla, 20 to 25 Dec, by train\" = what was decided\n🤔 Goa too costly, Manali too long for Nani = options rejected, with reasons\n👤 \"Papa and Mummy, family call, 2 Oct\" = who decided, and when\n🚌 \"Train cancelled = bus, not Goa\" = what would reopen it\n\nAt work: 4 columns, 2 minutes per decision. Saves you the \"why did we pick this?\" meeting in 3 months.\n\nSend this to the cousin who re-opens every family decision 👇\n\n#projectmanagement #projectmanager #decisionlog #pmlife #stakeholdermanagement",
+  "images": [
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-12/decision-log-family-trip-01.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-12/decision-log-family-trip-02.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-12/decision-log-family-trip-03.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-12/decision-log-family-trip-04.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-12/decision-log-family-trip-05.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-12/decision-log-family-trip-06.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-12/decision-log-family-trip-07.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-12/decision-log-family-trip-08.jpg"
+  ],
+  "alts": [
+   "Family trip to Shimla. Nobody remembers who decided.",
+   "The decision happened. The reason didn't survive.",
+   "What was decided",
+   "Options we looked at",
+   "Who decided, and when",
+   "What would change it",
+   "Decide once. Write it down. Stop re-deciding.",
+   "Log the decision. Save this."
+  ]
+ }
+]

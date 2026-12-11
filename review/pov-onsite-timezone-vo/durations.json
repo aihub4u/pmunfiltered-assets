@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.57,
+  "text": "POV: eleven thirty PM. Onsite client messages: quick question."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.5,
+  "text": "Then: are you there? Hello? Two missed calls."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.294,
+  "text": "Seven AM you wake up. Client: never mind, fixed it. Neend गई."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 5.048,
+  "text": "PM rule: agree on overlap hours, send an update before logoff, urgent means a call."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 1.9,
+  "text": "Send this to the friend who works on US time."
+ }
+]

@@ -70,7 +70,7 @@ const RL4 = {
     const tv = beat(sc, sc.key || 'answer', .3), hasIt = (sc.items || []).length > 0;
     // with items: stamp moves right and the item labels sit in the free band above the heads (no overlap)
     if (lt > tv) stamp(ctx, hasIt ? 820 : 470, hasIt ? 600 : 640, (hasIt ? .55 : .75) * popIn(lt, tv), sc.ok ? 'RIGHT' : 'WRONG', sc.ok ? GRN : CORL);
-    (sc.items || []).forEach(([e, s, key], i) => { const at = beat(sc, key, .4 + i * .2), kk = popIn(lt, at); if (kk <= 0) return; ctx.font = '700 40px Poppins'; const lw = ctx.measureText(`${e} ${s}`).width + 44; label(ctx, `${e} ${s}`, Math.max(40 + lw / 2, 340), 560 + i * 100, 40, '#fff', NAVYC, kk, (i % 2 ? .02 : -.02)); });
+    (sc.items || []).forEach(([e, s, key], i) => { const at = beat(sc, key, .4 + i * .2), kk = popIn(lt, at); if (kk <= 0) return; ctx.font = '700 36px Poppins'; const lw = ctx.measureText(`${e} ${s}`).width + 40; label(ctx, `${e} ${s}`, Math.max(40 + lw / 2, 340), 520 + i * 80, 36, '#fff', NAVYC, kk, (i % 2 ? .02 : -.02)); });
     stick(PMC, { x: 800, y: 1180, s: 330, flip: -1, face: { eyes: sc.ok ? 'happy' : 'x', mouth: sc.ok ? 'grin' : 'frown' }, arms: sc.ok ? { L: [.3, -.1], R: [2.7, .3] } : { L: [.3, -.1], R: [.3, -.1] } });
   },
   // the AC temperature fight with Papa: data, not drama
