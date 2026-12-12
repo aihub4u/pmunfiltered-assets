@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 4.664,
+  "text": "Interview question number twelve: the client calls your developers directly with new requests. What do you do?"
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 3.351,
+  "text": "Wrong answer: tell the team to ignore the client. Now the client calls your boss."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.167,
+  "text": "Right answer: one entry point. Every request goes to the backlog first."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.397,
+  "text": "Give the client a weekly slot. Team says politely: I'll add it to the list."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 3.766,
+  "text": "Like the शादी: relatives call the हलवाई directly. Mummy says: menu सिर्फ मुझसे."
+ },
+ {
+  "i": 5,
+  "file": "vo_05.wav",
+  "secs": 1.771,
+  "text": "Question number thirteen tomorrow. Follow."
+ }
+]

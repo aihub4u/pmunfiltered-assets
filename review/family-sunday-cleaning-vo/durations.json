@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.276,
+  "text": "Sunday, ten AM. Mummy announces: आज पूरा घर साफ होगा."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.683,
+  "text": "Papa starts washing the car. Beta cleans his phone storage."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.089,
+  "text": "Six PM: every room half done, and the sofa is stuck in the corridor."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 5.124,
+  "text": "That's a sprint with no goal. PM fix: one goal, Mummy sets priority, done means done."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 1.532,
+  "text": "Send this to the family group before next Sunday."
+ }
+]

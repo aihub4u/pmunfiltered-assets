@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.558,
+  "text": "POV: day one of your Goa leave. Manager: just one small thing."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.277,
+  "text": "Only five minutes on the laptop. Client is asking."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.678,
+  "text": "Three hours later you're debugging in the hotel lobby. Beach गया."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.964,
+  "text": "PM fix: a handover doc, a backup owner, and an out of office with a contact."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 1.85,
+  "text": "Send this to the friend who packs a laptop for Goa."
+ }
+]
