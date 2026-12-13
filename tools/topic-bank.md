@@ -1,11 +1,11 @@
 # Topic bank (mark used topics in content-log.md, not here)
 
-## Next week's mix (from the 6 Dec weekly review)
-- 15:30 / 17:00: lean on POV chat stories about office situations (best shares). Week target: 4 POV chats, 2 desi family, 1 corporate dictionary.
-- POV chats: pick situations people forward as a "receipt" in a team group (Friday deploy, standup, client WhatsApp at night, "quick call").
-- Interview series: keep daily, but aim for 18-22 s and show the wrong answer by second 3 and the right answer by second 7 (avg watch is about 6 s).
-- 07:00 carousel: reach stays at 3-5 per post. Keep it simple; Raj to decide whether the 07:00 slot should become a 4th Reel.
-- Used this week: stakeholder map, risk register, critical path, WIP limit, cost baseline (carousels); interview 1-6 topics; Friday fix, my machine, Monday standup (POV).
+## Next week's mix (from the 13 Dec weekly review, for 14-20 Dec)
+- 08:00 interview series: keep daily. It won the week (avg 228 views, all 5 shares of the week; No. 7 "best developer resigns before go-live" was top). Lean on crisis / high-stakes questions (resignation, missed date, boss over-promising). Show the wrong answer by second 3.
+- 17:00: lean desi family (best watch time among the rest, 6.6 s avg; shaadi season 7.9 s). Week target at 17:00: 4 desi family, 2 POV chat stories (automatic, so they get measured), 1 corporate dictionary (14 Dec Monday edition already scheduled). Dictionary had the weakest watch time (4.5 s).
+- 15:30 POV chats posted as "notification" show NO metrics in Buffer (all 7 this week null), so they cannot be judged here. Raj: check Instagram Insights for them, or let the job move some POV chats to 17:00 automatic.
+- 07:00 carousel: reach 1-5 per post again (views 4-21). Still waiting on Raj's call whether 07:00 becomes a 4th Reel.
+- Used up to 13 Dec: carousels stakeholder map, risk register, critical path, WIP limit, cost baseline, dependency, retro, WBS, minutes, decision log, SMART goals, project charter (14 Dec); interview 1-13; POV: Friday fix, my machine, Monday standup, go-live tomorrow, meeting-email, scope mein tha, sprint goal change, onsite timezone, leave laptop, reply all (14 Dec).
 
 ## Reels: scenarios and relatable
 - Client: "Ye toh scope mein tha na?" (when it wasn't)
