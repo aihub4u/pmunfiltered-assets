@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 4.595,
+  "text": "Corporate dictionary, Monday edition. Hope you had a great weekend means: something urgent is coming."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.32,
+  "text": "Do you have bandwidth means: you are doing it anyway."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 1.969,
+  "text": "Let's brainstorm means: you will make the deck."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.113,
+  "text": "Quick win means: nobody estimated it. चलो, शुरू करो."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 3.142,
+  "text": "PM version: ask what to drop, give an estimate, and agree a date."
+ },
+ {
+  "i": 5,
+  "file": "vo_05.wav",
+  "secs": 1.846,
+  "text": "Send this to the team group before Monday standup."
+ }
+]

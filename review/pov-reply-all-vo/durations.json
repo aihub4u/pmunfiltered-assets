@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 2.684,
+  "text": "POV: someone hits reply all on a mail to five hundred people."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.564,
+  "text": "Then forty more people reply all: me too, please remove me."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.716,
+  "text": "Someone replies all: stop replying all. Inbox: three hundred mails by lunch."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 4.092,
+  "text": "PM fix: big lists in BCC, reply only to the sender, and mute the thread."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.214,
+  "text": "Send this to the colleague whose finger lives on reply all."
+ }
+]
