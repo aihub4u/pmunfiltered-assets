@@ -5,7 +5,7 @@
 - 17:00: lean desi family (best watch time among the rest, 6.6 s avg; shaadi season 7.9 s). Week target at 17:00: 4 desi family, 2 POV chat stories (automatic, so they get measured), 1 corporate dictionary (14 Dec Monday edition already scheduled). Dictionary had the weakest watch time (4.5 s).
 - 15:30 POV chats posted as "notification" show NO metrics in Buffer (all 7 this week null), so they cannot be judged here. Raj: check Instagram Insights for them, or let the job move some POV chats to 17:00 automatic.
 - 07:00 carousel: reach 1-5 per post again (views 4-21). Still waiting on Raj's call whether 07:00 becomes a 4th Reel.
-- Used up to 13 Dec: carousels stakeholder map, risk register, critical path, WIP limit, cost baseline, dependency, retro, WBS, minutes, decision log, SMART goals, project charter (14 Dec); interview 1-13; POV: Friday fix, my machine, Monday standup, go-live tomorrow, meeting-email, scope mein tha, sprint goal change, onsite timezone, leave laptop, reply all (14 Dec).
+- Used up to 13 Dec: carousels stakeholder map, risk register, critical path, WIP limit, cost baseline, dependency, retro, WBS, minutes, decision log, SMART goals, project charter (14 Dec), change request (15 Dec); interview 1-14; POV: Friday fix, my machine, Monday standup, go-live tomorrow, meeting-email, scope mein tha, sprint goal change, onsite timezone, leave laptop, reply all (14 Dec), demo laptop update (15 Dec). Desi family: Nani recipe (15 Dec).
 
 ## Reels: scenarios and relatable
 - Client: "Ye toh scope mein tha na?" (when it wasn't)
