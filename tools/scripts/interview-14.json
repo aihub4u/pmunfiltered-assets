@@ -1,0 +1,8 @@
+[
+ "Interview question number fourteen: go-live night, production is down, and the client is calling. What do you do?",
+ "Wrong answer: first find out who broke it.",
+ "Right answer: fix first. Roll back if you have to, and get the system up.",
+ "Send the client an update every thirty minutes, even when there's no news.",
+ "Like the shaadi generator failing: पहले light, then the announcement, blame कल.",
+ "Question number fifteen tomorrow. Follow."
+]

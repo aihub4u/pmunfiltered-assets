@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 4.3,
+  "text": "POV: client demo at eleven. Ten fifty-nine, your laptop says: updating."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 3.64,
+  "text": "Client joins: can you share your screen? Laptop: one of forty-seven updates."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.234,
+  "text": "Restart. Login screen. Password changed last Friday. बस."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.955,
+  "text": "PM fix: set up thirty minutes early, keep a backup laptop, and have screenshots ready."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.502,
+  "text": "Send this to the colleague whose laptop always updates at the worst time."
+ }
+]

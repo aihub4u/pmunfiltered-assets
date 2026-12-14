@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 2.998,
+  "text": "Beta asks Nani for her recipe. Nani: नमक अंदाज़ से."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 3.234,
+  "text": "Mirch, थोड़ा सा. Cook until it's done. Measurements? None."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 1.847,
+  "text": "Beta's version tastes nothing like Nani's."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 5.526,
+  "text": "Knowledge stuck in one head. PM fix: write the steps, exact quantities, a trial run with Nani."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.635,
+  "text": "Send this to the family group before Nani's next visit."
+ }
+]
