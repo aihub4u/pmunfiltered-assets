@@ -15,7 +15,7 @@ POSTS = [
          {"tag": ("5. SET THE DEFAULT", GREEN), "title": "Silence becomes a decision", "blocks": [("example", "\"No reply = not coming. Paneer for 6 people only.\""), ("body", "Work: \"If I don't hear back by Thursday, we go ahead with option A.\"")]},
          {"end": True, "tag": ("PM UNFILTERED", AMBER), "title": "One name, one question, one deadline.", "sub": "Follow @pmunfiltered.in"},
      ],
-     "caption": "Mummy in the family group: \"Sunday lunch, kaun aa raha hai?\" Seen by 23. Replied by 0. But Chachu's Good Morning forward got 14 replies 🙏😅\n\n"
+     "caption": "Mummy in the family group: \"Sunday lunch, kaun aa raha hai?\" Seen by everyone. Replied by nobody. But Chachu's Good Morning forward got replies 🙏😅\n\n"
                 "How to follow up when nobody replies, Mummy style:\n"
                 "👤 One name: \"Pinky, Bunty, Chachu: coming?\"\n"
                 "❓ One question: \"Sunday 1 PM, reply Y or N\"\n"
