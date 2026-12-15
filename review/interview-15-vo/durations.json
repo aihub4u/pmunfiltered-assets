@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 4.393,
+  "text": "Interview question number fifteen: your vendor misses their delivery, and your go-live depends on it. What do you do?"
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.14,
+  "text": "Wrong answer: blame the vendor in the client call."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 4.011,
+  "text": "Right answer: check the impact the same day, and get a new date from the vendor in writing."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 2.582,
+  "text": "Then tell the client early, with options and a workaround."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 5.814,
+  "text": "Like the tent wala saying कल पक्का, the day before the shaadi. Papa already booked the backup."
+ },
+ {
+  "i": 5,
+  "file": "vo_05.wav",
+  "secs": 2.126,
+  "text": "Question number sixteen tomorrow. Follow."
+ }
+]

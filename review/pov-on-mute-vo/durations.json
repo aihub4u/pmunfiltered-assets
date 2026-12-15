@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.843,
+  "text": "POV: two minutes explaining the plan. Client: sorry, you're on mute."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.716,
+  "text": "You repeat it. Client: you're breaking up, send it on email?"
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.392,
+  "text": "You email it. Reply: let's get on a call to discuss. अरे यार."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 4.402,
+  "text": "PM fix: plan on email first, mic check, decisions in writing after."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 1.687,
+  "text": "Send this to the colleague who is always on mute."
+ }
+]
