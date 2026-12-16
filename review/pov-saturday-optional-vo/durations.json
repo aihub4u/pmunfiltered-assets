@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 4.955,
+  "text": "POV: Friday, seven PM. Invite: Saturday ten AM, quick connect, optional."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 1.926,
+  "text": "Optional. But your manager has already accepted."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.748,
+  "text": "Saturday, ten AM. Only you joined. Manager: let's do it Monday. अरे यार."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.18,
+  "text": "PM fix: agenda in the invite, is it urgent, else Monday morning."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 1.76,
+  "text": "Send this to your team before Friday evening."
+ }
+]

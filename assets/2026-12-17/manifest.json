@@ -1,0 +1,29 @@
+[
+ {
+  "slot": "07:00",
+  "dueAt": "2026-12-17T07:00:00+05:30",
+  "type": "carousel",
+  "id": "tshirt-sizing-kitchen",
+  "caption": "Papa: \"Khana kitni der mein banega?\" Mummy: \"Pehle bolo, banana kya hai?\" 🍛😅\n\nThat's estimation. T-shirt sizing, Mummy style:\n👕 Size, don't clock: chai = S, dal chawal = M, rajma = L, biryani for guests = XL\n🔁 Compare: \"Rajma took the whole morning last Sunday. Same size.\"\n✂️ Split the XL: marinate + rice + dum + raita\n👩‍🍳 The cook sizes it: Papa's \"rajma bas 20 minute\" doesn't count\n⏰ Give a range: \"dinner 8:30 to 9, depends on the cylinder\"\n\nAt work: a project manager asks the team for sizes first and gives a range, not an exact-hours promise on day 1.\n\nSend this to the colleague who gets asked \"exactly kitne hours?\" in every meeting 👇\n\n#projectmanagement #projectmanager #estimation #agile #pmlife",
+  "images": [
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-17/tshirt-sizing-kitchen-01.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-17/tshirt-sizing-kitchen-02.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-17/tshirt-sizing-kitchen-03.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-17/tshirt-sizing-kitchen-04.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-17/tshirt-sizing-kitchen-05.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-17/tshirt-sizing-kitchen-06.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-17/tshirt-sizing-kitchen-07.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-17/tshirt-sizing-kitchen-08.jpg"
+  ],
+  "alts": [
+   "Papa: \"Khana kitni der mein?\" Mummy: \"Pehle bolo, banana kya hai?\"",
+   "\"Exactly how many hours?\" on day 1",
+   "S, M, L, XL",
+   "Compare with something you've already done",
+   "An XL is not an estimate",
+   "The person doing the work gives the size",
+   "A range, not a promise",
+   "Size first. Split the XL. Give a range."
+  ]
+ }
+]
