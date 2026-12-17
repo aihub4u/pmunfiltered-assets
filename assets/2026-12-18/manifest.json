@@ -1,0 +1,29 @@
+[
+ {
+  "slot": "07:00",
+  "dueAt": "2026-12-18T07:00:00+05:30",
+  "type": "carousel",
+  "id": "weekly-update-hostel-call",
+  "caption": "Mummy: \"Padhai kaisi chal rahi hai?\" Hostel beta: \"Sab theek hai.\" Exam in 2 days, chapters done: 0 📚😅\n\nThat's a bad weekly update. The project manager version, hostel style:\n🚦 Status in one line: \"Amber: 3 of 5 chapters done, maths is behind\"\n✅ Done this week: finished items only\n⚠️ Risk + the ask: \"Can I skip the cousin's party on Sunday?\"\n📅 Next week: \"Maths by Wednesday, full mock on Friday\"\n📱 Fits on a phone: 5 lines, read in 30 seconds\n\nAt work: the weekly update to a senior stakeholder works the same way. Green, green, green, then red is the one update nobody forgives.\n\nSend this to the colleague whose status is always \"sab theek hai\" 👇\n\n#projectmanagement #projectmanager #statusreport #stakeholdermanagement #pmlife",
+  "images": [
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-18/weekly-update-hostel-call-01.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-18/weekly-update-hostel-call-02.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-18/weekly-update-hostel-call-03.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-18/weekly-update-hostel-call-04.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-18/weekly-update-hostel-call-05.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-18/weekly-update-hostel-call-06.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-18/weekly-update-hostel-call-07.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-18/weekly-update-hostel-call-08.jpg"
+  ],
+  "alts": [
+   "Mummy: \"Padhai kaisi chal rahi hai?\" Hostel beta: \"Sab theek hai.\"",
+   "\"All good\", until it isn't",
+   "Green, amber or red first",
+   "What actually got done",
+   "The risk, and your ask",
+   "The plan, with dates",
+   "5 lines. 30 seconds.",
+   "Status. Done. Risk + ask. Next week."
+  ]
+ }
+]
