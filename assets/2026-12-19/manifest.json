@@ -1,0 +1,29 @@
+[
+ {
+  "slot": "07:00",
+  "dueAt": "2026-12-19T07:00:00+05:30",
+  "type": "carousel",
+  "id": "standup-mummy-kitchen",
+  "caption": "Mummy runs a better standup than your 45-minute daily call ☕😅\n\n7:30 AM, kitchen. The project manager version of a standup, desi ghar style:\n⏰ Same time, short: 7:30 sharp, nobody sits down\n✅ Three questions: done, today, blocked (\"no geometry box!\")\n🙋 Blockers get an owner: \"Papa, on the way to office\"\n🅿️ Parking lot: wedding budget talk? \"Raat ko baat karenge\"\n🚌 End on time: 7:45, school bus and office cab, nobody misses it\n\nAt work: daily standup, 15 minutes max. Status meetings and design reviews go somewhere else.\n\nSend this to the Scrum Master whose standup needs a lunch break 👇\n\n#projectmanagement #projectmanager #dailystandup #scrum #pmlife",
+  "images": [
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-19/standup-mummy-kitchen-01.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-19/standup-mummy-kitchen-02.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-19/standup-mummy-kitchen-03.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-19/standup-mummy-kitchen-04.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-19/standup-mummy-kitchen-05.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-19/standup-mummy-kitchen-06.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-19/standup-mummy-kitchen-07.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-19/standup-mummy-kitchen-08.jpg"
+  ],
+  "alts": [
+   "Mummy runs a better standup than your 45-minute call",
+   "The standup that never stands up",
+   "Fixed time, timer on",
+   "Done. Today. Blocked.",
+   "An owner, not a debate",
+   "Long talks go later",
+   "7:45. Everyone leaves.",
+   "Done. Today. Blocked. Go."
+  ]
+ }
+]

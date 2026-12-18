@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.611,
+  "text": "POV: one hour knowledge transfer. Any questions? Silence."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.744,
+  "text": "Two minutes after the call: twelve messages. Quick doubt. Small query."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.362,
+  "text": "One just says hi. Then types for ten minutes."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.792,
+  "text": "PM fix: a shared doc for questions, and five quiet minutes before you end."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.335,
+  "text": "Send this to the team that gets doubts only after the call."
+ }
+]
