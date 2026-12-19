@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 4.103,
+  "text": "Question nineteen: two days before go-live, a critical bug. Client says go live anyway."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.015,
+  "text": "Wrong answer: go live quietly and hope."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 4.3,
+  "text": "Right answer: risk in writing. What breaks, who is affected, how often."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 4.794,
+  "text": "Options: fix first, a workaround, or drop it. Client decides, in writing."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 5.305,
+  "text": "Like Papa before Goa. Mechanic: brakes weak. Papa: Goa के बाद. Mummy: पहले brake."
+ },
+ {
+  "i": 5,
+  "file": "vo_05.wav",
+  "secs": 1.814,
+  "text": "Question number twenty tomorrow. Follow."
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.376,
+  "text": "POV: Sunday, nine PM. Manager: can we connect first thing tomorrow?"
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 3.516,
+  "text": "No context. Two AM: was it the reply all? The demo? Am I fired?"
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.41,
+  "text": "Monday, nine AM: can you share the PPT template?"
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 4.01,
+  "text": "PM fix: add the context, say if it's urgent, and not on Sunday night."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 1.845,
+  "text": "Send this to the manager who texts on Sunday night."
+ }
+]

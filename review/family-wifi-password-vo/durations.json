@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 2.94,
+  "text": "Sunday morning. Beta changes the WiFi password. Tells nobody."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 4.099,
+  "text": "Papa's video call drops. Dadi's serial stops. Mummy's payment fails at the shop."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 1.794,
+  "text": "Whole family in his room: नया password क्या है?"
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 4.579,
+  "text": "PM fix: before any change, tell who's affected, when, and what to do."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.002,
+  "text": "Send this to the one who changes things and tells nobody."
+ }
+]
