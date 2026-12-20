@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 4.037,
+  "text": "POV: December twenty one. Client: can we close all forty items before Christmas?"
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 3.451,
+  "text": "Team cancels plans. Late nights. All forty done by the twenty third."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.328,
+  "text": "Client's auto reply: on leave till January five. Happy holidays!"
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.434,
+  "text": "PM fix: before you rush, check who signs off and when they're on leave."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.25,
+  "text": "Send this to the team that worked late for an out of office."
+ }
+]

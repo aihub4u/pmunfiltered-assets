@@ -1,0 +1,29 @@
+[
+ {
+  "slot": "07:00",
+  "dueAt": "2026-12-21T07:00:00+05:30",
+  "type": "carousel",
+  "id": "gantt-shaadi-fridge",
+  "caption": "Cousin's shaadi in 6 weeks. Mummy already has a Gantt chart. She calls it \"the list on the fridge\" 📋💍\n\nGantt chart, shaadi style:\n📝 One row per task: cards, tailor, tent, halwai, mehendi\n📏 Bars for time: tailor 1 to 15 Jan, cards posted by the 10th\n🔗 Links: cards wait for the hall booking (Bua waits for nobody 😂)\n⭐ Milestones: sagai, mehendi, shaadi day\n🔁 Every Sunday: tick what's done, move what slipped\n\nAt work: same chart, with UAT and go-live as the stars. If nobody updates it, it's wall art.\n\nSend this to the cousin whose shaadi plan is still \"next week pakka\" 👇\n\n#projectmanagement #projectmanager #ganttchart #projectplanning #pmlife",
+  "images": [
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-21/gantt-shaadi-fridge-01.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-21/gantt-shaadi-fridge-02.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-21/gantt-shaadi-fridge-03.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-21/gantt-shaadi-fridge-04.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-21/gantt-shaadi-fridge-05.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-21/gantt-shaadi-fridge-06.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-21/gantt-shaadi-fridge-07.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-21/gantt-shaadi-fridge-08.jpg"
+  ],
+  "alts": [
+   "Mummy's shaadi list is a Gantt chart",
+   "Everything is \"next week\"",
+   "Tasks down the side",
+   "A start and an end",
+   "This waits for that",
+   "Dates that cannot move",
+   "The Sunday check",
+   "Rows, bars, links, stars, Sundays"
+  ]
+ }
+]
