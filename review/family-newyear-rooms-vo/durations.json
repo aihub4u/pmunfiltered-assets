@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.454,
+  "text": "Chachu in the family group: New Year in the hills! Rooms booked for everyone!"
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 3.271,
+  "text": "Thirtieth December: Bua's in-laws are also coming. Fourteen people, four rooms."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.04,
+  "text": "Chachu: मैंने पूछा था ना? Nobody replied, so I assumed."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 2.03,
+  "text": "PM fix: confirm the headcount in writing before you book."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.006,
+  "text": "Send this to the Chachu who books first and asks later."
+ }
+]

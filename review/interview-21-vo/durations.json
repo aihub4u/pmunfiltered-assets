@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 4.597,
+  "text": "Question twenty one: your team is exhausted after three releases. Client wants one more before New Year."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.468,
+  "text": "Wrong answer: order pizza and ask for one more weekend."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 4.472,
+  "text": "Right answer: show the facts. Overtime hours, leave cancelled, bugs going up."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.044,
+  "text": "Give the client options: less scope, or a January date."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.128,
+  "text": "Like Mummy after three festivals: इस बार order करेंगे."
+ },
+ {
+  "i": 5,
+  "file": "vo_05.wav",
+  "secs": 1.619,
+  "text": "Question twenty two tomorrow. Follow."
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 4.593,
+  "text": "POV: December thirtieth, six PM. Code freeze tomorrow. Client: one small change, five minutes."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 1.464,
+  "text": "You deploy it. Login breaks."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.737,
+  "text": "Thirty first, eleven PM. You're fixing production while everyone counts down."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 5.805,
+  "text": "PM fix: freeze means freeze. Urgent? Approval, rollback plan, someone on call."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.275,
+  "text": "Send this to the team that fixed production on New Year's Eve."
+ }
+]
