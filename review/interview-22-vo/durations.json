@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.802,
+  "text": "Question twenty two: half your team is on leave for Christmas week. Client expects full speed."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 1.891,
+  "text": "Wrong answer: cancel everyone's leave."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.992,
+  "text": "Right answer: share the leave plan with the client early. Agree less scope for that week."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 2.248,
+  "text": "Keep one person on call per area, and rotate it."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.609,
+  "text": "Like Mummy when the maid takes Diwali leave: इस हफ़्ते simple खाना."
+ },
+ {
+  "i": 5,
+  "file": "vo_05.wav",
+  "secs": 1.854,
+  "text": "Question twenty three tomorrow. Follow."
+ }
+]

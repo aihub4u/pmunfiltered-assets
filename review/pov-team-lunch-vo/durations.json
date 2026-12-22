@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.607,
+  "text": "POV: year-end team lunch. Manager asks: where should we go?"
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 3.96,
+  "text": "Biryani, pizza, anything. Three days, forty seven messages, zero decisions."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.508,
+  "text": "Friday, one PM: five client calls. Table for fifteen, four people eat."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.801,
+  "text": "PM fix: two options only, vote by five PM, organiser decides."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.351,
+  "text": "Send this to your team group that still can't decide."
+ }
+]
