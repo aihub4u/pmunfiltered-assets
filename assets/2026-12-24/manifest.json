@@ -1,0 +1,29 @@
+[
+ {
+  "slot": "07:00",
+  "dueAt": "2026-12-24T07:00:00+05:30",
+  "type": "carousel",
+  "id": "lessons-learned-mummy-diary",
+  "caption": "Every December Mummy writes \"next time\" in her diary. Every December Papa says \"haan, yaad hai\" 📒😂\n\nHer diary is a project lessons learned log:\n📝 What happened: halwai booked 2 weeks before the shaadi\n🔍 Why: nobody owned it, not \"the halwai was bad\"\n📏 Next time: book 3 months early\n🙋 Owner: Mummy, by name\n📂 Findable: kitchen drawer, not Papa's memory\n\nAt work: write these 5 before the year ends, and read them at the next project kickoff.\n\nSend this to the colleague who makes the same mistake every year 👇\n\n#projectmanagement #projectmanager #lessonslearned #yearend #pmlife",
+  "images": [
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-24/lessons-learned-mummy-diary-01.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-24/lessons-learned-mummy-diary-02.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-24/lessons-learned-mummy-diary-03.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-24/lessons-learned-mummy-diary-04.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-24/lessons-learned-mummy-diary-05.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-24/lessons-learned-mummy-diary-06.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-24/lessons-learned-mummy-diary-07.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-24/lessons-learned-mummy-diary-08.jpg"
+  ],
+  "alts": [
+   "Lessons learned, the Mummy way",
+   "\"Haan, yaad hai\"",
+   "Write the facts first",
+   "Find the real reason",
+   "Turn it into a rule",
+   "Give the rule an owner",
+   "Store it where people look",
+   "Learn once, not every year"
+  ]
+ }
+]

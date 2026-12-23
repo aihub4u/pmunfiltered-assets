@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 2.368,
+  "text": "Maps says twenty five minutes. Papa: मुझे shortcut पता है."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.379,
+  "text": "Road closed. Then a buffalo. Then a U-turn."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.045,
+  "text": "Seventy minutes later, Papa: traffic बहुत था आज."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 5.485,
+  "text": "That's skipping testing in a project. PM fix: test the shortcut, trust the data, keep the route that works."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 1.736,
+  "text": "Send this to the Papa who knows a shortcut."
+ }
+]
