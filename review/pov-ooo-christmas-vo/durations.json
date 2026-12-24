@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.954,
+  "text": "POV: Christmas holiday. Out of office on. Limited access to email."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 4.193,
+  "text": "Ten AM: one small reply. Eleven: a quick call. Lunch: fourteen emails."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.426,
+  "text": "Mummy: फोन रखो, खाना ठंडा हो गया."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.69,
+  "text": "PM fix: name a backup, notifications off, reply after the holiday."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.274,
+  "text": "Send this to the colleague who is on leave but online."
+ }
+]
