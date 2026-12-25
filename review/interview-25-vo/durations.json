@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 4.185,
+  "text": "Question twenty five: the client says your estimate is too high. Do it in half the time."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.148,
+  "text": "Wrong answer: say yes, and cut the estimate."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.519,
+  "text": "Right answer: show what is inside the estimate, task by task."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.518,
+  "text": "Then give options: less scope for the early date, or release in phases."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 3.165,
+  "text": "Like the painter: Papa says two days, painter says हो जाएगा. One coat."
+ },
+ {
+  "i": 5,
+  "file": "vo_05.wav",
+  "secs": 2.01,
+  "text": "Question twenty six tomorrow. Follow."
+ }
+]

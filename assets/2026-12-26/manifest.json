@@ -1,0 +1,29 @@
+[
+ {
+  "slot": "07:00",
+  "dueAt": "2026-12-26T07:00:00+05:30",
+  "type": "carousel",
+  "id": "delay-message-late-train",
+  "caption": "Train 3 hours late. Papa on the platform since 5:30 AM. Your message at 7: \"thoda late hai\" 🚆☕😂\n\nHow a project manager tells a delay:\n⏰ Tell early: the moment the app shows it\n🕘 New time first: \"9:30, not 6:30\"\n🌫️ One-line reason: \"fog\", not a story\n🙏 The ask: \"leave at 8:45, bring my jacket\"\n📲 Next update: \"I'll message at Kanpur\"\n\nAt work: the same 5 lines turn a delay email into something the client can plan with.\n\nSend this to the colleague whose delay update is just \"slight delay\" 👇\n\n#projectmanagement #projectmanager #clientcommunication #stakeholdermanagement #pmlife",
+  "images": [
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-26/delay-message-late-train-01.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-26/delay-message-late-train-02.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-26/delay-message-late-train-03.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-26/delay-message-late-train-04.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-26/delay-message-late-train-05.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-26/delay-message-late-train-06.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-26/delay-message-late-train-07.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-26/delay-message-late-train-08.jpg"
+  ],
+  "alts": [
+   "Train late? Tell them like a PM",
+   "\"Thoda late hai\"",
+   "The moment you know",
+   "Lead with the new time",
+   "Reason, not drama",
+   "Say what you need",
+   "Promise the next update",
+   "Late is fine. Silent is not."
+  ]
+ }
+]

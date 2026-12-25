@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.943,
+  "text": "Papa's phone: update available. Papa taps, remind me later. For six months."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 3.143,
+  "text": "Shaadi day: storage full. Camera stops at the varmala."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.54,
+  "text": "Whole evening deleting good morning images. Four thousand of them."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 4.099,
+  "text": "That's technical debt. PM fix: small fixes weekly, don't postpone forever."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 1.848,
+  "text": "Send this to the Papa who taps remind me later."
+ }
+]
