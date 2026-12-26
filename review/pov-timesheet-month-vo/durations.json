@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.597,
+  "text": "POV: HR mail. Fill all December timesheets by six PM today."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.931,
+  "text": "What did you do on December third? No idea. Calendar empty too."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.159,
+  "text": "So everything goes to one code: meetings. Thirty one days of meetings."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.283,
+  "text": "PM fix: two minutes daily, right project code, set a reminder."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.103,
+  "text": "Send this to the friend filling a month of timesheets tonight."
+ }
+]

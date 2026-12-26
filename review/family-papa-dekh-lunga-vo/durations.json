@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.635,
+  "text": "Papa's rule: bijli bill, gas booking, car insurance. सब मैं देख लूंगा."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.481,
+  "text": "Thirty first December: all three due. Papa on a work call."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.402,
+  "text": "Gas over, bill overdue, insurance expired. Papa: मुझे याद क्यों नहीं दिलाया?"
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.774,
+  "text": "That's a PM who won't delegate. Fix: one owner each, with a due date."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.023,
+  "text": "Send this to the Papa who does it all, alone."
+ }
+]
