@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.256,
+  "text": "Question twenty seven: your manager says, report the project green. It is amber."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.428,
+  "text": "Wrong answer: report green, and fix it quietly."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.907,
+  "text": "Right answer: report amber, with the recovery plan and a date."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.123,
+  "text": "Escalate early. Leadership hates surprises more than bad news."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 3.697,
+  "text": "Like the report card: Papa finds the maths marks at the PTM. बस."
+ },
+ {
+  "i": 5,
+  "file": "vo_05.wav",
+  "secs": 2.007,
+  "text": "Question twenty eight tomorrow. Follow."
+ }
+]

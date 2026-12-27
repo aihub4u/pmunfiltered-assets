@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.009,
+  "text": "POV: team group. Who is on support on the thirty first night?"
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 3.025,
+  "text": "Fifteen people. Seen by fifteen. Zero replies."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.515,
+  "text": "Eleven PM: manager adds the new joiner. Welcome to the team."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.742,
+  "text": "PM fix: publish the on call roster early, rotate it, name a backup."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 1.774,
+  "text": "Send this to the new joiner on call this New Year."
+ }
+]
