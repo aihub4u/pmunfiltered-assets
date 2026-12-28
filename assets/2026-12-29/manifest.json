@@ -1,0 +1,29 @@
+[
+ {
+  "slot": "07:00",
+  "dueAt": "2026-12-29T07:00:00+05:30",
+  "type": "carousel",
+  "id": "burndown-shaadi-cards",
+  "caption": "Shaadi ke 200 cards, 10 days. Day 6: 160 still in the bag. Papa: \"ho jayega\" 💌😂\n\nThat bag is literally a burn-down chart, the project manager's favourite graph:\n📦 200 cards in the bag = the total work left\n📏 20 cards a day on Mummy's calendar = the ideal line\n☕ Day 3: 10 cards, 10 chais = the real line\n🚨 160 left when the line says 80 = you are late, act now\n\nTip for project managers: update what is left every evening, and fix the gap on day 4, not day 9.\n\nSend this to the colleague whose status is always \"ho jayega\" 👇\n\n#projectmanagement #projectmanager #burndownchart #agile #pmlife",
+  "images": [
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-29/burndown-shaadi-cards-01.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-29/burndown-shaadi-cards-02.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-29/burndown-shaadi-cards-03.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-29/burndown-shaadi-cards-04.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-29/burndown-shaadi-cards-05.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-29/burndown-shaadi-cards-06.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-29/burndown-shaadi-cards-07.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-29/burndown-shaadi-cards-08.jpg"
+  ],
+  "alts": [
+   "Shaadi cards = burn-down chart",
+   "\"Ho jayega\" is not a plan",
+   "Count what is left",
+   "A straight line to zero",
+   "Count every evening",
+   "Above the line = trouble",
+   "Fix it on day 4, not day 9",
+   "Count daily. Act on day 4."
+  ]
+ }
+]

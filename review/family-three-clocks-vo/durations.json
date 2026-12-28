@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 2.518,
+  "text": "Thirty first night. Whole family on the terrace for the countdown."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 4.79,
+  "text": "Papa's phone says twelve. The TV says eleven fifty eight. Chachu's watch: twelve oh three."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.362,
+  "text": "Result: Happy New Year, three times. Dadi went to sleep after the first one."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.608,
+  "text": "That's no single source of truth. Fix: one clock that everyone checks."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.018,
+  "text": "Send this to the family that does three countdowns."
+ }
+]
