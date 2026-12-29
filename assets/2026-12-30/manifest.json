@@ -1,0 +1,29 @@
+[
+ {
+  "slot": "07:00",
+  "dueAt": "2026-12-30T07:00:00+05:30",
+  "type": "carousel",
+  "id": "agile-waterfall-dinner",
+  "caption": "31st night dinner. Mummy planned 8 dishes two weeks ago. At midnight everyone asked for Maggi 🍜😂\n\nThat kitchen is literally Agile vs Waterfall, explained for project managers:\n📋 Full menu fixed, everything served at 9 = waterfall\n🍛 Shaadi halwai, 300 plates, fixed date = when waterfall works\n🥟 First round of pakode, more chutney next round = agile\n🤷 Teen cousins nobody can predict = when agile works\n🍚 Biryani planned, starters adjusted live = hybrid, what most teams really do\n\nTip for project managers: if the requirement is fixed, plan it. If nobody knows the taste yet, serve a small batch first.\n\nSend this to the colleague who still argues Agile vs Waterfall in every meeting 👇\n\n#projectmanagement #projectmanager #agile #waterfall #pmlife",
+  "images": [
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-30/agile-waterfall-dinner-01.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-30/agile-waterfall-dinner-02.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-30/agile-waterfall-dinner-03.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-30/agile-waterfall-dinner-04.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-30/agile-waterfall-dinner-05.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-30/agile-waterfall-dinner-06.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-30/agile-waterfall-dinner-07.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-30/agile-waterfall-dinner-08.jpg"
+  ],
+  "alts": [
+   "31st dinner = Agile vs Waterfall",
+   "Plan everything, learn at the end",
+   "Plan it all, then cook",
+   "Fixed menu = waterfall",
+   "Small batch, taste, adjust",
+   "Unknown taste = agile",
+   "Hybrid is normal",
+   "Fixed: plan. Unclear: taste."
+  ]
+ }
+]

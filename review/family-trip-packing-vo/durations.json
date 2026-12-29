@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.093,
+  "text": "New Year family trip. Papa: one car, one boot. Pack light."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 4.251,
+  "text": "Mummy: six bags, सब ज़रूरी है. Dadi's pickle jar. Chintu's cricket kit."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.644,
+  "text": "Papa sits on the suitcase. The boot still won't close. Pickle jar on Dadi's lap."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 4.137,
+  "text": "That's capacity planning. Fix: check the space first, then pick the must haves."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.094,
+  "text": "Send this to the family that packs like it's moving house."
+ }
+]

@@ -87,7 +87,8 @@ function drawClock(ctx, x, y, r, ang) {
 }
 function stamp(ctx, x, y, s, label, col, rot = -.12) {
   ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s);
-  rrect(ctx, -230, -80, 460, 160, 26); ctx.fillStyle = 'rgba(255,255,255,.92)'; ctx.fill(); ctx.lineWidth = 16; ctx.strokeStyle = col; ctx.stroke();
+  ctx.font = `700 104px Poppins`; const hw = Math.max(230, ctx.measureText(label).width / 2 + 44);
+  rrect(ctx, -hw, -80, hw * 2, 160, 26); ctx.fillStyle = 'rgba(255,255,255,.92)'; ctx.fill(); ctx.lineWidth = 16; ctx.strokeStyle = col; ctx.stroke();
   text(ctx, label, 0, 34, 104, col, null, 0);
   ctx.restore();
 }
