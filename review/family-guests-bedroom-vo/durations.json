@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 2.485,
+  "text": "Guests in thirty minutes. The whole house is a mess."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 4.642,
+  "text": "Mummy's plan: clean only the drawing room. Everything else goes into the bedroom. Door band."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.258,
+  "text": "Guest asks for the washroom. Chintu opens the bedroom door. सब गिर गया."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 4.213,
+  "text": "That's an MVP. Fix: ship what users see first, then clean what you hid."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 2.01,
+  "text": "Send this to the family with one door nobody opens."
+ }
+]

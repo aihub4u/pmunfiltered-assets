@@ -1,0 +1,38 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 3.363,
+  "text": "Question thirty: you join a new project on Monday. What do you do in week one?"
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.671,
+  "text": "Wrong answer: change the plan and the meetings on day one."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.112,
+  "text": "Right answer: listen first. Meet every stakeholder one by one."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 4.093,
+  "text": "Read the plan, the risks and the last status report. Find the top three problems."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 3.687,
+  "text": "Like the new cook who moved every masala box on day one. Mummy: हल्दी कहाँ है?"
+ },
+ {
+  "i": 5,
+  "file": "vo_05.wav",
+  "secs": 1.782,
+  "text": "Question thirty one tomorrow. Follow."
+ }
+]

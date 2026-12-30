@@ -1,0 +1,29 @@
+[
+ {
+  "slot": "07:00",
+  "dueAt": "2026-12-31T07:00:00+05:30",
+  "type": "carousel",
+  "id": "acceptance-criteria-sweets",
+  "caption": "Mummy: \"Party ke liye sweets le aana.\" Papa came back with soan papdi 📦😂\n\nThat's literally acceptance criteria, explained for project managers:\n👵 15 guests, Dadi can't eat hard sweets = who is it for\n🍮 Rasgulla from the old shop, not soan papdi = what exactly\n⏰ 2 kg, in the fridge by 8 PM = how much, by when\n✅ Given 15 guests, when the cake is cut, then every plate gets 2 = write it as a test\n🚪 Papa reads the list back at the door = agree before you start\n\nTip for project managers: if you can't test it, it isn't a requirement yet. Write the acceptance criteria before the work starts.\n\nSend this to the colleague whose requirement this week was just \"make it better\" 👇\n\n#projectmanagement #projectmanager #acceptancecriteria #businessanalyst #pmlife",
+  "images": [
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-31/acceptance-criteria-sweets-01.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-31/acceptance-criteria-sweets-02.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-31/acceptance-criteria-sweets-03.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-31/acceptance-criteria-sweets-04.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-31/acceptance-criteria-sweets-05.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-31/acceptance-criteria-sweets-06.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-31/acceptance-criteria-sweets-07.jpg",
+   "https://raw.githubusercontent.com/aihub4u/pmunfiltered-assets/main/assets/2026-12-31/acceptance-criteria-sweets-08.jpg"
+  ],
+  "alts": [
+   "\"Party ke liye sweets le aana\"",
+   "Vague ask, big surprise",
+   "Name the user first",
+   "Say what done looks like",
+   "Add numbers and a time",
+   "Given, when, then",
+   "Read it back, then go",
+   "Clear ask, no soan papdi"
+  ]
+ }
+]
