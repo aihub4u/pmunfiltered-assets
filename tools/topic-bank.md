@@ -7,6 +7,7 @@
 - 15:30 stays notification (Raj adds a trending sound); still no Buffer metrics for these.
 - New Year hooks this week: 31 Dec on-call, 1 Jan resolutions (SMART goals carousel already used), first day back after the holidays, January planning, appraisal self-review.
 - 07:00 carousel: reach 2-6 per post for the fourth week running. Still waiting on Raj's call whether 07:00 becomes a 4th Reel.
+- Used 1 Jan: now/next/later roadmap via Papa's 2027 ghar list (carousel); interview No. 31 (promotion you can't give now); desi family Papa's 5 apps, diary wins (change management); POV day 1 at a new job, no laptop, no access.
 - Used 31 Dec: acceptance criteria via Papa's soan papdi (carousel); interview No. 30 (new project, week one: listen first); POV 2027 resolution no meetings before 10, 1 Jan 9 AM kickoff; desi family guests in 30 min, mess into the bedroom = MVP.
 - Used 30 Dec: Agile vs Waterfall via 31st night dinner (carousel); interview No. 29 (sponsor leaves mid-project); desi family New Year trip packing, boot won't close (capacity planning); POV self appraisal, every win from December.
 - Already used, easy to repeat by mistake (check content-log.md): family colony cricket bat owner (10 Dec), family Tatkal booking = go-live (Reel), Papa leaves early for the train.
