@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 2.455,
+  "text": "POV: day one at the new job. Laptop? कल आ जाएगा."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 2.804,
+  "text": "Access needs your manager's approval. Manager is on leave till the fifth."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 3.72,
+  "text": "Day three. Still no access. Leave policy read four times."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 3.98,
+  "text": "PM fix: access ready before day one, a buddy, and a first week plan."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 1.949,
+  "text": "Send this to the new joiner still waiting for a laptop."
+ }
+]
