@@ -1,0 +1,32 @@
+[
+ {
+  "i": 0,
+  "file": "vo_00.wav",
+  "secs": 2.783,
+  "text": "POV: you wish the client Happy New Year in the project group."
+ },
+ {
+  "i": 1,
+  "file": "vo_01.wav",
+  "secs": 3.37,
+  "text": "One minute later: any update on the UAT bugs? Me: sharing by EOD."
+ },
+ {
+  "i": 2,
+  "file": "vo_02.wav",
+  "secs": 2.621,
+  "text": "First January. Laptop open. Family dinner ठंडा हो गया."
+ },
+ {
+  "i": 3,
+  "file": "vo_03.wav",
+  "secs": 4.045,
+  "text": "PM fix: send the status before the break. Open items, owners, dates."
+ },
+ {
+  "i": 4,
+  "file": "vo_04.wav",
+  "secs": 3.083,
+  "text": "Send this to the colleague whose New Year wish came with a bug list."
+ }
+]

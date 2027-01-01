@@ -78,7 +78,15 @@ def tts_line(text, out_wav, **over):
     if c["engine"] == "stock":
         body = json.dumps({"text": text, "target_language_code": LANG, "model": "bulbul:v3", "speaker": c["speaker"],
                            "pace": c["pace"], "temperature": c["temperature"], "speech_sample_rate": 44100}).encode()
-        data = _post(TTS_API, body, "application/json")
+        try:
+            data = _post(TTS_API, body, "application/json")
+        except RuntimeError as e:
+            # 1 Jan 2027: bulbul:v3 returns HTTP 500 for speech_sample_rate 44100/48000/32000; 24000 works.
+            # Fall back to 24 kHz (ffmpeg below resamples to 44.1 kHz anyway).
+            if "HTTP 500" not in str(e):
+                raise
+            b = json.loads(body); b["speech_sample_rate"] = 24000
+            data = _post(TTS_API, json.dumps(b).encode(), "application/json")
         b64 = data["audios"][0]
     else:
         body, ctype = _multipart({"text": text, "language_code": LANG, "voice_id": VOICE_ID, "pace": c["pace"],
